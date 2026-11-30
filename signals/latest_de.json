@@ -2,16 +2,18 @@
   "status": "ok",
   "region": "de",
   "boerse": "Xetra",
-  "handelstag": "2026-11-27",
-  "erstellt": "2026-11-27T17:46+01:00",
+  "handelstag": "2026-11-30",
+  "erstellt": "2026-11-30T18:05+01:00",
   "marktfilter": {
     "DAX": true,
     "MDAX": false,
     "TecDAX": true
   },
   "top_signale": [],
-  "weitere_signale": 0,
-  "gesperrt_oder_marktfilter": [],
+  "weitere_signale": 1,
+  "gesperrt_oder_marktfilter": [
+    "TLX.DE (B): Marktfilter"
+  ],
   "heute_geschlossene_papier_trades": [],
   "offene_papier_trades": 0,
   "diagnose": {
@@ -20,7 +22,7 @@
     "liquide_geprueft": 74,
     "rohsignale": {
       "A": 0,
-      "B": 0,
+      "B": 1,
       "C": 0
     }
   },
@@ -39,9 +41,9 @@
     },
     "B": {
       "name": "Momentum-Ausbruch",
-      "signale": 5,
-      "offen": 2,
-      "wartend": 2,
+      "signale": 6,
+      "offen": 4,
+      "wartend": 1,
       "ausgelassen": 0,
       "geschlossen": 1,
       "trefferquote": 0.0,
@@ -52,14 +54,14 @@
     "C": {
       "name": "Drift nach Zahlen",
       "signale": 4,
-      "offen": 3,
+      "offen": 2,
       "wartend": 0,
       "ausgelassen": 1,
-      "geschlossen": 0,
-      "trefferquote": null,
+      "geschlossen": 1,
+      "trefferquote": 0.0,
       "avg_gewinn": null,
-      "avg_verlust": null,
-      "erwartungswert": null
+      "avg_verlust": -0.0575,
+      "erwartungswert": -0.0575
     }
   }
 }
