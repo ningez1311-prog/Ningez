@@ -2,28 +2,29 @@
   "status": "ok",
   "region": "de",
   "boerse": "Xetra",
-  "handelstag": "2026-11-30",
-  "erstellt": "2026-11-30T18:05+01:00",
+  "handelstag": "2026-12-01",
+  "erstellt": "2026-12-01T18:30+01:00",
   "marktfilter": {
     "DAX": true,
     "MDAX": false,
     "TecDAX": true
   },
   "top_signale": [],
-  "weitere_signale": 1,
+  "weitere_signale": 2,
   "gesperrt_oder_marktfilter": [
-    "TLX.DE (B): Marktfilter"
+    "GXI.DE (B): Marktfilter",
+    "GXI.DE (C): Marktfilter"
   ],
   "heute_geschlossene_papier_trades": [],
-  "offene_papier_trades": 0,
+  "offene_papier_trades": 1,
   "diagnose": {
     "universum": 100,
-    "kursreihen": 102,
+    "kursreihen": 101,
     "liquide_geprueft": 74,
     "rohsignale": {
       "A": 0,
       "B": 1,
-      "C": 0
+      "C": 1
     }
   },
   "kennzahlen": {
@@ -41,9 +42,9 @@
     },
     "B": {
       "name": "Momentum-Ausbruch",
-      "signale": 6,
-      "offen": 4,
-      "wartend": 1,
+      "signale": 9,
+      "offen": 5,
+      "wartend": 3,
       "ausgelassen": 0,
       "geschlossen": 1,
       "trefferquote": 0.0,
@@ -53,9 +54,9 @@
     },
     "C": {
       "name": "Drift nach Zahlen",
-      "signale": 4,
+      "signale": 5,
       "offen": 2,
-      "wartend": 0,
+      "wartend": 1,
       "ausgelassen": 1,
       "geschlossen": 1,
       "trefferquote": 0.0,

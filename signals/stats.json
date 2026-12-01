@@ -13,8 +13,8 @@
   },
   "B": {
     "name": "Momentum-Ausbruch",
-    "signale": 8,
-    "offen": 4,
+    "signale": 9,
+    "offen": 5,
     "wartend": 3,
     "ausgelassen": 0,
     "geschlossen": 1,
@@ -25,9 +25,9 @@
   },
   "C": {
     "name": "Drift nach Zahlen",
-    "signale": 4,
+    "signale": 5,
     "offen": 2,
-    "wartend": 0,
+    "wartend": 1,
     "ausgelassen": 1,
     "geschlossen": 1,
     "trefferquote": 0.0,
