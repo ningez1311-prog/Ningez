@@ -2,27 +2,42 @@
   "status": "ok",
   "region": "us",
   "boerse": "NYSE/Nasdaq",
-  "handelstag": "2026-11-30",
-  "erstellt": "2026-11-30T16:32-05:00",
+  "handelstag": "2026-12-01",
+  "erstellt": "2026-12-01T17:05-05:00",
   "marktfilter": {
-    "S&P 500": false,
+    "S&P 500": true,
     "Nasdaq 100": false
   },
-  "top_signale": [],
-  "weitere_signale": 2,
-  "gesperrt_oder_marktfilter": [
-    "MSI (B): Marktfilter",
-    "DIS (B): Marktfilter"
+  "top_signale": [
+    {
+      "strategie_name": "Momentum-Ausbruch",
+      "ticker": "TECH",
+      "name": "Bio-Techne",
+      "index": "S&P 500",
+      "close": 72.99,
+      "max_einstieg": 75.1797,
+      "stop": 67.8807,
+      "ziel_ca": null,
+      "time_stop": 40,
+      "detail": "Neues 52W-Hoch, 6M-Performance 47%, 1.84x Volumen",
+      "earnings_flag": "",
+      "hebel_max": 10.2,
+      "ko_schwelle_max": 65.8443,
+      "max_einsatz_eur": 140.0,
+      "stop_abstand_pct": 0.07
+    }
   ],
+  "weitere_signale": 0,
+  "gesperrt_oder_marktfilter": [],
   "heute_geschlossene_papier_trades": [],
-  "offene_papier_trades": 6,
+  "offene_papier_trades": 8,
   "diagnose": {
     "universum": 519,
     "kursreihen": 518,
     "liquide_geprueft": 515,
     "rohsignale": {
       "A": 0,
-      "B": 2,
+      "B": 1,
       "C": 1
     }
   },
@@ -41,9 +56,9 @@
     },
     "B": {
       "name": "Momentum-Ausbruch",
-      "signale": 8,
-      "offen": 4,
-      "wartend": 3,
+      "signale": 10,
+      "offen": 7,
+      "wartend": 2,
       "ausgelassen": 0,
       "geschlossen": 1,
       "trefferquote": 0.0,
@@ -53,9 +68,9 @@
     },
     "C": {
       "name": "Drift nach Zahlen",
-      "signale": 4,
+      "signale": 5,
       "offen": 2,
-      "wartend": 0,
+      "wartend": 1,
       "ausgelassen": 1,
       "geschlossen": 1,
       "trefferquote": 0.0,
