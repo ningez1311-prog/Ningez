@@ -2,43 +2,25 @@
   "status": "ok",
   "region": "us",
   "boerse": "NYSE/Nasdaq",
-  "handelstag": "2026-12-02",
-  "erstellt": "2026-12-02T17:08-05:00",
+  "handelstag": "2026-12-03",
+  "erstellt": "2026-12-03T17:03-05:00",
   "marktfilter": {
     "S&P 500": true,
     "Nasdaq 100": false
   },
-  "top_signale": [
-    {
-      "strategie_name": "Momentum-Ausbruch",
-      "ticker": "CPAY",
-      "name": "Corpay",
-      "index": "S&P 500",
-      "close": 462.97,
-      "max_einstieg": 476.8591,
-      "stop": 430.5621,
-      "ziel_ca": null,
-      "time_stop": 40,
-      "detail": "Neues 52W-Hoch, 6M-Performance 31%, 1.53x Volumen",
-      "earnings_flag": "",
-      "hebel_max": 10.2,
-      "ko_schwelle_max": 417.6452,
-      "max_einsatz_eur": 140.0,
-      "stop_abstand_pct": 0.07
-    }
-  ],
+  "top_signale": [],
   "weitere_signale": 0,
   "gesperrt_oder_marktfilter": [],
   "heute_geschlossene_papier_trades": [],
-  "offene_papier_trades": 8,
+  "offene_papier_trades": 10,
   "diagnose": {
     "universum": 519,
     "kursreihen": 519,
     "liquide_geprueft": 514,
     "rohsignale": {
       "A": 0,
-      "B": 1,
-      "C": 0
+      "B": 0,
+      "C": 3
     }
   },
   "kennzahlen": {
@@ -57,8 +39,8 @@
     "B": {
       "name": "Momentum-Ausbruch",
       "signale": 11,
-      "offen": 8,
-      "wartend": 2,
+      "offen": 10,
+      "wartend": 0,
       "ausgelassen": 0,
       "geschlossen": 1,
       "trefferquote": 0.0,
