@@ -2,8 +2,8 @@
   "status": "ok",
   "region": "de",
   "boerse": "Xetra",
-  "handelstag": "2026-12-03",
-  "erstellt": "2026-12-03T18:42+01:00",
+  "handelstag": "2026-12-04",
+  "erstellt": "2026-12-04T18:03+01:00",
   "marktfilter": {
     "DAX": true,
     "MDAX": false,
@@ -40,8 +40,8 @@
     "B": {
       "name": "Momentum-Ausbruch",
       "signale": 11,
-      "offen": 8,
-      "wartend": 2,
+      "offen": 10,
+      "wartend": 0,
       "ausgelassen": 0,
       "geschlossen": 1,
       "trefferquote": 0.0,
