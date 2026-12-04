@@ -25,9 +25,9 @@
   },
   "C": {
     "name": "Drift nach Zahlen",
-    "signale": 5,
+    "signale": 6,
     "offen": 3,
-    "wartend": 0,
+    "wartend": 1,
     "ausgelassen": 1,
     "geschlossen": 1,
     "trefferquote": 0.0,

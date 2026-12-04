@@ -2,15 +2,17 @@
   "status": "ok",
   "region": "us",
   "boerse": "NYSE/Nasdaq",
-  "handelstag": "2026-12-03",
-  "erstellt": "2026-12-03T17:03-05:00",
+  "handelstag": "2026-12-04",
+  "erstellt": "2026-12-04T16:29-05:00",
   "marktfilter": {
-    "S&P 500": true,
+    "S&P 500": false,
     "Nasdaq 100": false
   },
   "top_signale": [],
-  "weitere_signale": 0,
-  "gesperrt_oder_marktfilter": [],
+  "weitere_signale": 1,
+  "gesperrt_oder_marktfilter": [
+    "ULTA (C): Marktfilter"
+  ],
   "heute_geschlossene_papier_trades": [],
   "offene_papier_trades": 10,
   "diagnose": {
@@ -20,7 +22,7 @@
     "rohsignale": {
       "A": 0,
       "B": 0,
-      "C": 3
+      "C": 1
     }
   },
   "kennzahlen": {
@@ -50,9 +52,9 @@
     },
     "C": {
       "name": "Drift nach Zahlen",
-      "signale": 5,
+      "signale": 6,
       "offen": 3,
-      "wartend": 0,
+      "wartend": 1,
       "ausgelassen": 1,
       "geschlossen": 1,
       "trefferquote": 0.0,
