@@ -2,23 +2,24 @@
   "status": "ok",
   "region": "us",
   "boerse": "NYSE/Nasdaq",
-  "handelstag": "2026-12-08",
-  "erstellt": "2026-12-08T16:29-05:00",
+  "handelstag": "2026-12-09",
+  "erstellt": "2026-12-09T16:20-05:00",
   "marktfilter": {
     "S&P 500": false,
     "Nasdaq 100": false
   },
   "top_signale": [],
-  "weitere_signale": 1,
+  "weitere_signale": 2,
   "gesperrt_oder_marktfilter": [
-    "NDAQ (B): Marktfilter"
+    "LH (B): Marktfilter",
+    "SNPS (C): Marktfilter"
   ],
   "heute_geschlossene_papier_trades": [],
-  "offene_papier_trades": 11,
+  "offene_papier_trades": 12,
   "diagnose": {
     "universum": 519,
-    "kursreihen": 518,
-    "liquide_geprueft": 515,
+    "kursreihen": 519,
+    "liquide_geprueft": 516,
     "rohsignale": {
       "A": 0,
       "B": 1,
@@ -40,8 +41,8 @@
     },
     "B": {
       "name": "Momentum-Ausbruch",
-      "signale": 12,
-      "offen": 10,
+      "signale": 13,
+      "offen": 11,
       "wartend": 1,
       "ausgelassen": 0,
       "geschlossen": 1,
@@ -52,9 +53,9 @@
     },
     "C": {
       "name": "Drift nach Zahlen",
-      "signale": 6,
+      "signale": 7,
       "offen": 4,
-      "wartend": 0,
+      "wartend": 1,
       "ausgelassen": 1,
       "geschlossen": 1,
       "trefferquote": 0.0,
