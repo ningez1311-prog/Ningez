@@ -2,27 +2,43 @@
   "status": "ok",
   "region": "us",
   "boerse": "NYSE/Nasdaq",
-  "handelstag": "2026-12-09",
-  "erstellt": "2026-12-09T16:20-05:00",
+  "handelstag": "2026-12-10",
+  "erstellt": "2026-12-10T16:33-05:00",
   "marktfilter": {
     "S&P 500": false,
     "Nasdaq 100": false
   },
   "top_signale": [],
-  "weitere_signale": 2,
-  "gesperrt_oder_marktfilter": [
-    "LH (B): Marktfilter",
-    "SNPS (C): Marktfilter"
+  "weitere_signale": 0,
+  "gesperrt_oder_marktfilter": [],
+  "heute_geschlossene_papier_trades": [
+    {
+      "strategy": "B",
+      "ticker": "A",
+      "exit_reason": "Unter 20-Tage-Linie",
+      "ret_pct": -0.026
+    },
+    {
+      "strategy": "B",
+      "ticker": "CPAY",
+      "exit_reason": "Unter 20-Tage-Linie",
+      "ret_pct": -0.0243
+    },
+    {
+      "strategy": "C",
+      "ticker": "ULTA",
+      "exit_reason": "Stop",
+      "ret_pct": -0.0558
+    }
   ],
-  "heute_geschlossene_papier_trades": [],
-  "offene_papier_trades": 12,
+  "offene_papier_trades": 11,
   "diagnose": {
     "universum": 519,
     "kursreihen": 519,
     "liquide_geprueft": 516,
     "rohsignale": {
       "A": 0,
-      "B": 1,
+      "B": 0,
       "C": 1
     }
   },
@@ -42,26 +58,26 @@
     "B": {
       "name": "Momentum-Ausbruch",
       "signale": 13,
-      "offen": 11,
-      "wartend": 1,
+      "offen": 10,
+      "wartend": 0,
       "ausgelassen": 0,
-      "geschlossen": 1,
+      "geschlossen": 3,
       "trefferquote": 0.0,
       "avg_gewinn": null,
-      "avg_verlust": -0.0808,
-      "erwartungswert": -0.0808
+      "avg_verlust": -0.0437,
+      "erwartungswert": -0.0437
     },
     "C": {
       "name": "Drift nach Zahlen",
       "signale": 7,
       "offen": 4,
-      "wartend": 1,
+      "wartend": 0,
       "ausgelassen": 1,
-      "geschlossen": 1,
+      "geschlossen": 2,
       "trefferquote": 0.0,
       "avg_gewinn": null,
-      "avg_verlust": -0.0575,
-      "erwartungswert": -0.0575
+      "avg_verlust": -0.0567,
+      "erwartungswert": -0.0567
     }
   }
 }
