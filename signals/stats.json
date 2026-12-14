@@ -14,14 +14,14 @@
   "B": {
     "name": "Momentum-Ausbruch",
     "signale": 14,
-    "offen": 9,
+    "offen": 8,
     "wartend": 1,
     "ausgelassen": 0,
-    "geschlossen": 4,
+    "geschlossen": 5,
     "trefferquote": 0.0,
     "avg_gewinn": null,
-    "avg_verlust": -0.0395,
-    "erwartungswert": -0.0395
+    "avg_verlust": -0.0379,
+    "erwartungswert": -0.0379
   },
   "C": {
     "name": "Drift nach Zahlen",

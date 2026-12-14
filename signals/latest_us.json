@@ -2,8 +2,8 @@
   "status": "ok",
   "region": "us",
   "boerse": "NYSE/Nasdaq",
-  "handelstag": "2026-12-11",
-  "erstellt": "2026-12-11T16:24-05:00",
+  "handelstag": "2026-12-14",
+  "erstellt": "2026-12-14T16:22-05:00",
   "marktfilter": {
     "S&P 500": false,
     "Nasdaq 100": false
@@ -13,13 +13,13 @@
   "gesperrt_oder_marktfilter": [],
   "heute_geschlossene_papier_trades": [
     {
-      "strategy": "C",
-      "ticker": "SNPS",
-      "exit_reason": "Stop",
-      "ret_pct": -0.0469
+      "strategy": "B",
+      "ticker": "WTW",
+      "exit_reason": "Unter 20-Tage-Linie",
+      "ret_pct": -0.0315
     }
   ],
-  "offene_papier_trades": 10,
+  "offene_papier_trades": 9,
   "diagnose": {
     "universum": 519,
     "kursreihen": 519,
@@ -27,7 +27,7 @@
     "rohsignale": {
       "A": 0,
       "B": 0,
-      "C": 2
+      "C": 1
     }
   },
   "kennzahlen": {
@@ -45,15 +45,15 @@
     },
     "B": {
       "name": "Momentum-Ausbruch",
-      "signale": 13,
-      "offen": 10,
-      "wartend": 0,
+      "signale": 14,
+      "offen": 8,
+      "wartend": 1,
       "ausgelassen": 0,
-      "geschlossen": 3,
+      "geschlossen": 5,
       "trefferquote": 0.0,
       "avg_gewinn": null,
-      "avg_verlust": -0.0437,
-      "erwartungswert": -0.0437
+      "avg_verlust": -0.0379,
+      "erwartungswert": -0.0379
     },
     "C": {
       "name": "Drift nach Zahlen",
