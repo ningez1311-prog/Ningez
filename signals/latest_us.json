@@ -2,24 +2,44 @@
   "status": "ok",
   "region": "us",
   "boerse": "NYSE/Nasdaq",
-  "handelstag": "2026-12-14",
-  "erstellt": "2026-12-14T16:22-05:00",
+  "handelstag": "2026-12-15",
+  "erstellt": "2026-12-15T16:24-05:00",
   "marktfilter": {
     "S&P 500": false,
     "Nasdaq 100": false
   },
   "top_signale": [],
-  "weitere_signale": 0,
-  "gesperrt_oder_marktfilter": [],
+  "weitere_signale": 1,
+  "gesperrt_oder_marktfilter": [
+    "ORCL (C): Marktfilter"
+  ],
   "heute_geschlossene_papier_trades": [
     {
+      "strategy": "C",
+      "ticker": "TSN",
+      "exit_reason": "Zeitstop",
+      "ret_pct": -0.0035
+    },
+    {
       "strategy": "B",
-      "ticker": "WTW",
+      "ticker": "MSI",
       "exit_reason": "Unter 20-Tage-Linie",
-      "ret_pct": -0.0315
+      "ret_pct": -0.0174
+    },
+    {
+      "strategy": "B",
+      "ticker": "NDAQ",
+      "exit_reason": "Unter 20-Tage-Linie",
+      "ret_pct": -0.0747
+    },
+    {
+      "strategy": "B",
+      "ticker": "LH",
+      "exit_reason": "Unter 20-Tage-Linie",
+      "ret_pct": -0.0329
     }
   ],
-  "offene_papier_trades": 9,
+  "offene_papier_trades": 5,
   "diagnose": {
     "universum": 519,
     "kursreihen": 519,
@@ -46,26 +66,26 @@
     "B": {
       "name": "Momentum-Ausbruch",
       "signale": 14,
-      "offen": 8,
-      "wartend": 1,
+      "offen": 6,
+      "wartend": 0,
       "ausgelassen": 0,
-      "geschlossen": 5,
+      "geschlossen": 8,
       "trefferquote": 0.0,
       "avg_gewinn": null,
-      "avg_verlust": -0.0379,
-      "erwartungswert": -0.0379
+      "avg_verlust": -0.0393,
+      "erwartungswert": -0.0393
     },
     "C": {
       "name": "Drift nach Zahlen",
-      "signale": 7,
-      "offen": 3,
-      "wartend": 0,
+      "signale": 8,
+      "offen": 1,
+      "wartend": 1,
       "ausgelassen": 1,
-      "geschlossen": 3,
-      "trefferquote": 0.0,
-      "avg_gewinn": null,
-      "avg_verlust": -0.0534,
-      "erwartungswert": -0.0534
+      "geschlossen": 5,
+      "trefferquote": 0.2,
+      "avg_gewinn": 0.09,
+      "avg_verlust": -0.0409,
+      "erwartungswert": -0.0147
     }
   }
 }
