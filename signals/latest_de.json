@@ -2,29 +2,22 @@
   "status": "ok",
   "region": "de",
   "boerse": "Xetra",
-  "handelstag": "2026-12-15",
-  "erstellt": "2026-12-15T18:04+01:00",
+  "handelstag": "2026-12-16",
+  "erstellt": "2026-12-16T23:46+01:00",
   "marktfilter": {
-    "DAX": true,
+    "DAX": false,
     "MDAX": false,
     "TecDAX": true
   },
   "top_signale": [],
   "weitere_signale": 0,
   "gesperrt_oder_marktfilter": [],
-  "heute_geschlossene_papier_trades": [
-    {
-      "strategy": "C",
-      "ticker": "GXI.DE",
-      "exit_reason": "Ziel",
-      "ret_pct": 0.09
-    }
-  ],
+  "heute_geschlossene_papier_trades": [],
   "offene_papier_trades": 2,
   "diagnose": {
     "universum": 100,
     "kursreihen": 102,
-    "liquide_geprueft": 75,
+    "liquide_geprueft": 74,
     "rohsignale": {
       "A": 0,
       "B": 0,
@@ -47,26 +40,26 @@
     "B": {
       "name": "Momentum-Ausbruch",
       "signale": 14,
-      "offen": 9,
+      "offen": 6,
       "wartend": 0,
       "ausgelassen": 0,
-      "geschlossen": 5,
+      "geschlossen": 8,
       "trefferquote": 0.0,
       "avg_gewinn": null,
-      "avg_verlust": -0.0379,
-      "erwartungswert": -0.0379
+      "avg_verlust": -0.0393,
+      "erwartungswert": -0.0393
     },
     "C": {
       "name": "Drift nach Zahlen",
-      "signale": 7,
-      "offen": 2,
-      "wartend": 0,
+      "signale": 8,
+      "offen": 1,
+      "wartend": 1,
       "ausgelassen": 1,
-      "geschlossen": 4,
-      "trefferquote": 0.25,
+      "geschlossen": 5,
+      "trefferquote": 0.2,
       "avg_gewinn": 0.09,
-      "avg_verlust": -0.0534,
-      "erwartungswert": -0.0176
+      "avg_verlust": -0.0409,
+      "erwartungswert": -0.0147
     }
   }
 }
