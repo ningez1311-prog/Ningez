@@ -2,10 +2,10 @@
   "status": "ok",
   "region": "de",
   "boerse": "Xetra",
-  "handelstag": "2026-12-16",
-  "erstellt": "2026-12-16T23:46+01:00",
+  "handelstag": "2026-12-17",
+  "erstellt": "2026-12-17T20:58+01:00",
   "marktfilter": {
-    "DAX": false,
+    "DAX": true,
     "MDAX": false,
     "TecDAX": true
   },
