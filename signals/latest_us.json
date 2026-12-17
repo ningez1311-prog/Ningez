@@ -1,6 +1,85 @@
 {
-  "status": "kein_handelstag",
+  "status": "ok",
   "region": "us",
-  "erstellt": "2026-12-16T20:55-05:00",
-  "letzter_handelstag": "2026-12-15"
+  "boerse": "NYSE/Nasdaq",
+  "handelstag": "2026-12-17",
+  "erstellt": "2026-12-17T18:38-05:00",
+  "marktfilter": {
+    "S&P 500": false,
+    "Nasdaq 100": false
+  },
+  "top_signale": [],
+  "weitere_signale": 1,
+  "gesperrt_oder_marktfilter": [
+    "JBL (C): Marktfilter"
+  ],
+  "heute_geschlossene_papier_trades": [
+    {
+      "strategy": "B",
+      "ticker": "DIS",
+      "exit_reason": "Unter 20-Tage-Linie",
+      "ret_pct": 0.0251
+    },
+    {
+      "strategy": "B",
+      "ticker": "DIS",
+      "exit_reason": "Unter 20-Tage-Linie",
+      "ret_pct": -0.0037
+    },
+    {
+      "strategy": "B",
+      "ticker": "DIS",
+      "exit_reason": "Unter 20-Tage-Linie",
+      "ret_pct": -0.024
+    }
+  ],
+  "offene_papier_trades": 2,
+  "diagnose": {
+    "universum": 519,
+    "kursreihen": 518,
+    "liquide_geprueft": 515,
+    "rohsignale": {
+      "A": 0,
+      "B": 0,
+      "C": 3
+    }
+  },
+  "kennzahlen": {
+    "A": {
+      "name": "Turnaround",
+      "signale": 0,
+      "offen": 0,
+      "wartend": 0,
+      "ausgelassen": 0,
+      "geschlossen": 0,
+      "trefferquote": null,
+      "avg_gewinn": null,
+      "avg_verlust": null,
+      "erwartungswert": null
+    },
+    "B": {
+      "name": "Momentum-Ausbruch",
+      "signale": 14,
+      "offen": 3,
+      "wartend": 0,
+      "ausgelassen": 0,
+      "geschlossen": 11,
+      "trefferquote": 0.091,
+      "avg_gewinn": 0.0251,
+      "avg_verlust": -0.0342,
+      "erwartungswert": -0.0288
+    },
+    "C": {
+      "name": "Drift nach Zahlen",
+      "signale": 9,
+      "offen": 1,
+      "wartend": 1,
+      "ausgelassen": 2,
+      "geschlossen": 5,
+      "trefferquote": 0.2,
+      "avg_gewinn": 0.09,
+      "avg_verlust": -0.0409,
+      "erwartungswert": -0.0147
+    }
+  }
 }
