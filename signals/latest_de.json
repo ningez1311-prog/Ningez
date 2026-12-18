@@ -2,8 +2,8 @@
   "status": "ok",
   "region": "de",
   "boerse": "Xetra",
-  "handelstag": "2026-12-17",
-  "erstellt": "2026-12-17T20:58+01:00",
+  "handelstag": "2026-12-18",
+  "erstellt": "2026-12-18T21:04+01:00",
   "marktfilter": {
     "DAX": true,
     "MDAX": false,
@@ -17,7 +17,7 @@
   "diagnose": {
     "universum": 100,
     "kursreihen": 102,
-    "liquide_geprueft": 74,
+    "liquide_geprueft": 75,
     "rohsignale": {
       "A": 0,
       "B": 0,
@@ -40,21 +40,21 @@
     "B": {
       "name": "Momentum-Ausbruch",
       "signale": 14,
-      "offen": 6,
+      "offen": 3,
       "wartend": 0,
       "ausgelassen": 0,
-      "geschlossen": 8,
-      "trefferquote": 0.0,
-      "avg_gewinn": null,
-      "avg_verlust": -0.0393,
-      "erwartungswert": -0.0393
+      "geschlossen": 11,
+      "trefferquote": 0.091,
+      "avg_gewinn": 0.0251,
+      "avg_verlust": -0.0342,
+      "erwartungswert": -0.0288
     },
     "C": {
       "name": "Drift nach Zahlen",
-      "signale": 8,
+      "signale": 9,
       "offen": 1,
       "wartend": 1,
-      "ausgelassen": 1,
+      "ausgelassen": 2,
       "geschlossen": 5,
       "trefferquote": 0.2,
       "avg_gewinn": 0.09,
