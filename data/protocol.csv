@@ -3,7 +3,7 @@ id,region,strategy,ticker,index,signal_date,signal_close,stop,target_pct,time_st
 2026-11-17-B-EVK.DE,de,B,EVK.DE,MDAX,2026-11-17,22.08,20.5344,,40,22.7424,False,,False,0.3714,closed,2026-11-18,22.1,,2026-11-19,20.5344,Stop,2,-0.0808,2026-11-19
 2026-11-18-C-PANW,us,C,PANW,S&P 500,2026-11-18,339.92,311.63,0.1,20,350.1176,False,Zahlen bestätigt,False,0.2298,skipped,,,,2026-11-19,,Gap über Einstiegsgrenze,0,,2026-11-19
 2026-11-18-B-DIS,us,B,DIS,S&P 500,2026-11-18,122.36,113.7948,,40,126.0308,False,,False,0.1846,closed,2026-11-19,121.965,,2026-12-16,126.24,Unter 20-Tage-Linie,19,0.0251,2026-12-16
-2026-11-19-C-PDD,us,C,PDD,Nasdaq 100,2026-11-19,86.0,82.02,0.1,20,88.58,False,Zahlen bestätigt,False,0.4372,open,2026-11-20,87.016,95.7176,,,,19,,2026-12-17
+2026-11-19-C-PDD,us,C,PDD,Nasdaq 100,2026-11-19,86.0,82.02,0.1,20,88.58,False,Zahlen bestätigt,False,0.4372,closed,2026-11-20,87.016,95.7176,2026-12-18,87.51,Zeitstop,20,-0.0043,2026-12-18
 2026-11-24-B-A,us,B,A,S&P 500,2026-11-24,183.52,170.6736,,40,189.0256,False,,False,0.5897,closed,2026-11-25,179.5,,2026-12-10,176.63,Unter 20-Tage-Linie,11,-0.026,2026-12-10
 2026-11-24-C-DLTR,us,C,DLTR,S&P 500,2026-11-24,154.65,147.83,0.1,20,159.2895,False,Zahlen bestätigt,False,0.3074,closed,2026-11-25,155.2,170.72,2026-11-27,147.83,Stop,2,-0.0575,2026-11-27
 2026-11-25-B-DIS,us,B,DIS,S&P 500,2026-11-25,125.6,116.808,,40,129.368,False,,False,0.2201,closed,2026-11-27,125.45,,2026-12-16,126.24,Unter 20-Tage-Linie,14,-0.0037,2026-12-16
@@ -21,4 +21,12 @@ id,region,strategy,ticker,index,signal_date,signal_close,stop,target_pct,time_st
 2026-12-09-C-SNPS,us,C,SNPS,S&P 500,2026-12-09,457.33,437.25,0.1,20,471.0499,False,Zahlen bestätigt,False,0.2315,closed,2026-12-10,454.0,499.4,2026-12-11,437.25,Stop,2,-0.0469,2026-12-11
 2026-12-14-B-GXI.DE,de,B,GXI.DE,MDAX,2026-12-14,35.98,33.4614,,40,37.0594,False,Zahlen in Kürze – gesperrt,False,0.4055,open,2026-12-15,36.0,,,,,4,,2026-12-18
 2026-12-15-C-ORCL,us,C,ORCL,S&P 500,2026-12-15,108.32,101.58,0.1,20,111.5696,False,Zahlen bestätigt,False,0.2879,skipped,,,,2026-12-16,,Gap über Einstiegsgrenze,0,,2026-12-16
-2026-12-17-C-JBL,us,C,JBL,S&P 500,2026-12-17,308.0,288.02,0.1,20,317.24,False,Zahlen bestätigt,False,0.1625,pending,,,,,,,0,,
+2026-12-17-C-JBL,us,C,JBL,S&P 500,2026-12-17,308.0,288.02,0.1,20,317.24,False,Zahlen bestätigt,False,0.1625,open,2026-12-18,307.22,337.942,,,,1,,2026-12-18
+2026-12-18-A-APA,us,A,APA,S&P 500,2026-12-18,40.28,37.83,0.08,10,41.4884,False,,False,0.347,pending,,,,,,,0,,
+2026-12-18-A-BMY,us,A,BMY,S&P 500,2026-12-18,54.98,52.58,0.08,10,56.6294,False,,False,0.328,pending,,,,,,,0,,
+2026-12-18-C-CCL,us,C,CCL,S&P 500,2026-12-18,31.25,29.965,0.1,20,32.1875,False,Zahlen bestätigt,False,0.3027,pending,,,,,,,0,,
+2026-12-18-B-CDW,us,B,CDW,S&P 500,2026-12-18,186.1,173.073,,40,191.683,False,,False,0.5195,pending,,,,,,,0,,
+2026-12-18-B-CPAY,us,B,CPAY,S&P 500,2026-12-18,471.49,438.4857,,40,485.6347,False,,False,0.3581,pending,,,,,,,0,,
+2026-12-18-B-DRI,us,B,DRI,S&P 500,2026-12-18,245.37,228.1941,,40,252.7311,False,,False,0.1763,pending,,,,,,,0,,
+2026-12-18-A-HAL,us,A,HAL,S&P 500,2026-12-18,29.4,26.36,0.08,10,30.282,False,,False,0.2762,pending,,,,,,,0,,
+2026-12-18-A-JKHY,us,A,JKHY,S&P 500,2026-12-18,152.39,141.35,0.08,10,156.9617,False,,False,0.5052,pending,,,,,,,0,,

@@ -2,54 +2,49 @@
   "status": "ok",
   "region": "us",
   "boerse": "NYSE/Nasdaq",
-  "handelstag": "2026-12-17",
-  "erstellt": "2026-12-17T18:38-05:00",
+  "handelstag": "2026-12-18",
+  "erstellt": "2026-12-18T18:43-05:00",
   "marktfilter": {
     "S&P 500": false,
     "Nasdaq 100": false
   },
   "top_signale": [],
-  "weitere_signale": 1,
+  "weitere_signale": 8,
   "gesperrt_oder_marktfilter": [
-    "JBL (C): Marktfilter"
+    "APA (A): Marktfilter",
+    "BMY (A): Marktfilter",
+    "CCL (C): Marktfilter",
+    "CDW (B): Marktfilter",
+    "CPAY (B): Marktfilter",
+    "DRI (B): Marktfilter",
+    "HAL (A): Marktfilter",
+    "JKHY (A): Marktfilter"
   ],
   "heute_geschlossene_papier_trades": [
     {
-      "strategy": "B",
-      "ticker": "DIS",
-      "exit_reason": "Unter 20-Tage-Linie",
-      "ret_pct": 0.0251
-    },
-    {
-      "strategy": "B",
-      "ticker": "DIS",
-      "exit_reason": "Unter 20-Tage-Linie",
-      "ret_pct": -0.0037
-    },
-    {
-      "strategy": "B",
-      "ticker": "DIS",
-      "exit_reason": "Unter 20-Tage-Linie",
-      "ret_pct": -0.024
+      "strategy": "C",
+      "ticker": "PDD",
+      "exit_reason": "Zeitstop",
+      "ret_pct": -0.0043
     }
   ],
   "offene_papier_trades": 2,
   "diagnose": {
     "universum": 519,
-    "kursreihen": 518,
-    "liquide_geprueft": 515,
+    "kursreihen": 519,
+    "liquide_geprueft": 516,
     "rohsignale": {
-      "A": 0,
-      "B": 0,
-      "C": 3
+      "A": 4,
+      "B": 3,
+      "C": 7
     }
   },
   "kennzahlen": {
     "A": {
       "name": "Turnaround",
-      "signale": 0,
+      "signale": 4,
       "offen": 0,
-      "wartend": 0,
+      "wartend": 4,
       "ausgelassen": 0,
       "geschlossen": 0,
       "trefferquote": null,
@@ -59,9 +54,9 @@
     },
     "B": {
       "name": "Momentum-Ausbruch",
-      "signale": 14,
+      "signale": 17,
       "offen": 3,
-      "wartend": 0,
+      "wartend": 3,
       "ausgelassen": 0,
       "geschlossen": 11,
       "trefferquote": 0.091,
@@ -71,15 +66,15 @@
     },
     "C": {
       "name": "Drift nach Zahlen",
-      "signale": 9,
+      "signale": 10,
       "offen": 1,
       "wartend": 1,
       "ausgelassen": 2,
-      "geschlossen": 5,
-      "trefferquote": 0.2,
+      "geschlossen": 6,
+      "trefferquote": 0.167,
       "avg_gewinn": 0.09,
-      "avg_verlust": -0.0409,
-      "erwartungswert": -0.0147
+      "avg_verlust": -0.0336,
+      "erwartungswert": -0.013
     }
   }
 }

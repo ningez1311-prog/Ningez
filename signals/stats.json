@@ -1,9 +1,9 @@
 {
   "A": {
     "name": "Turnaround",
-    "signale": 0,
+    "signale": 4,
     "offen": 0,
-    "wartend": 0,
+    "wartend": 4,
     "ausgelassen": 0,
     "geschlossen": 0,
     "trefferquote": null,
@@ -13,9 +13,9 @@
   },
   "B": {
     "name": "Momentum-Ausbruch",
-    "signale": 14,
+    "signale": 17,
     "offen": 3,
-    "wartend": 0,
+    "wartend": 3,
     "ausgelassen": 0,
     "geschlossen": 11,
     "trefferquote": 0.091,
@@ -25,14 +25,14 @@
   },
   "C": {
     "name": "Drift nach Zahlen",
-    "signale": 9,
+    "signale": 10,
     "offen": 1,
     "wartend": 1,
     "ausgelassen": 2,
-    "geschlossen": 5,
-    "trefferquote": 0.2,
+    "geschlossen": 6,
+    "trefferquote": 0.167,
     "avg_gewinn": 0.09,
-    "avg_verlust": -0.0409,
-    "erwartungswert": -0.0147
+    "avg_verlust": -0.0336,
+    "erwartungswert": -0.013
   }
 }
