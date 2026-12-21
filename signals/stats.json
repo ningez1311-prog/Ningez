@@ -13,9 +13,9 @@
   },
   "B": {
     "name": "Momentum-Ausbruch",
-    "signale": 17,
+    "signale": 18,
     "offen": 3,
-    "wartend": 3,
+    "wartend": 4,
     "ausgelassen": 0,
     "geschlossen": 11,
     "trefferquote": 0.091,

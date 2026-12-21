@@ -1,620 +1,620 @@
 ticker,name,region,index,benchmark,updated
-ADS.DE,Adidas,de,DAX,^GDAXI,2026-12-14
-AIR.PA,Airbus,de,DAX,^GDAXI,2026-12-14
-ALV.DE,Allianz,de,DAX,^GDAXI,2026-12-14
-BAS.DE,BASF,de,DAX,^GDAXI,2026-12-14
-BAYN.DE,Bayer,de,DAX,^GDAXI,2026-12-14
-BEI.DE,Beiersdorf,de,DAX,^GDAXI,2026-12-14
-BMW.DE,BMW,de,DAX,^GDAXI,2026-12-14
-BNR.DE,Brenntag,de,DAX,^GDAXI,2026-12-14
-CBK.DE,Commerzbank,de,DAX,^GDAXI,2026-12-14
-CON.DE,Continental,de,DAX,^GDAXI,2026-12-14
-DTG.DE,Daimler Truck,de,DAX,^GDAXI,2026-12-14
-DBK.DE,Deutsche Bank,de,DAX,^GDAXI,2026-12-14
-DB1.DE,Deutsche Börse,de,DAX,^GDAXI,2026-12-14
-DHL.DE,Deutsche Post,de,DAX,^GDAXI,2026-12-14
-DTE.DE,Deutsche Telekom,de,DAX,^GDAXI,2026-12-14
-EOAN.DE,E.ON,de,DAX,^GDAXI,2026-12-14
-FRE.DE,Fresenius,de,DAX,^GDAXI,2026-12-14
-FME.DE,Fresenius Medical Care,de,DAX,^GDAXI,2026-12-14
-G1A.DE,GEA Group,de,DAX,^GDAXI,2026-12-14
-HNR1.DE,Hannover Re,de,DAX,^GDAXI,2026-12-14
-HEI.DE,Heidelberg Materials,de,DAX,^GDAXI,2026-12-14
-HEN3.DE,Henkel,de,DAX,^GDAXI,2026-12-14
-IFX.DE,Infineon Technologies,de,DAX,^GDAXI,2026-12-14
-MBG.DE,Mercedes-Benz Group,de,DAX,^GDAXI,2026-12-14
-MRK.DE,Merck,de,DAX,^GDAXI,2026-12-14
-MTX.DE,MTU Aero Engines,de,DAX,^GDAXI,2026-12-14
-MUV2.DE,Munich Re,de,DAX,^GDAXI,2026-12-14
-PAH3.DE,Porsche SE,de,DAX,^GDAXI,2026-12-14
-QIA.DE,Qiagen,de,DAX,^GDAXI,2026-12-14
-RHM.DE,Rheinmetall,de,DAX,^GDAXI,2026-12-14
-RWE.DE,RWE,de,DAX,^GDAXI,2026-12-14
-SAP.DE,SAP,de,DAX,^GDAXI,2026-12-14
-G24.DE,Scout24,de,DAX,^GDAXI,2026-12-14
-SIE.DE,Siemens,de,DAX,^GDAXI,2026-12-14
-ENR.DE,Siemens Energy,de,DAX,^GDAXI,2026-12-14
-SHL.DE,Siemens Healthineers,de,DAX,^GDAXI,2026-12-14
-SY1.DE,Symrise,de,DAX,^GDAXI,2026-12-14
-VOW3.DE,Volkswagen Group,de,DAX,^GDAXI,2026-12-14
-VNA.DE,Vonovia,de,DAX,^GDAXI,2026-12-14
-ZAL.DE,Zalando,de,DAX,^GDAXI,2026-12-14
-AIXA.DE,Aixtron,de,MDAX,^MDAXI,2026-12-14
-AT1.DE,Aroundtown,de,MDAX,^MDAXI,2026-12-14
-NDA.DE,Aurubis,de,MDAX,^MDAXI,2026-12-14
-BC8.DE,Bechtle,de,MDAX,^MDAXI,2026-12-14
-BFSA.DE,Befesa,de,MDAX,^MDAXI,2026-12-14
-GBF.DE,Bilfinger,de,MDAX,^MDAXI,2026-12-14
-AFX.DE,Carl Zeiss Meditec,de,MDAX,^MDAXI,2026-12-14
-EVD.DE,CTS Eventim,de,MDAX,^MDAXI,2026-12-14
-DHER.DE,Delivery Hero,de,MDAX,^MDAXI,2026-12-14
-LHA.DE,Lufthansa,de,MDAX,^MDAXI,2026-12-14
-ECV.DE,Encavis,de,MDAX,^MDAXI,2026-12-14
-EVK.DE,Evonik,de,MDAX,^MDAXI,2026-12-14
-EVT.DE,Evotec,de,MDAX,^MDAXI,2026-12-14
-FRA.DE,Fraport,de,MDAX,^MDAXI,2026-12-14
-FNTN.DE,Freenet,de,MDAX,^MDAXI,2026-12-14
-FPE3.DE,Fuchs Petrolub,de,MDAX,^MDAXI,2026-12-14
-GXI.DE,Gerresheimer,de,MDAX,^MDAXI,2026-12-14
-HLE.DE,Hella,de,MDAX,^MDAXI,2026-12-14
-HFG.DE,HelloFresh,de,MDAX,^MDAXI,2026-12-14
-HAG.DE,Hensoldt,de,MDAX,^MDAXI,2026-12-14
-HOT.DE,Hochtief,de,MDAX,^MDAXI,2026-12-14
-BOSS.DE,Hugo Boss,de,MDAX,^MDAXI,2026-12-14
-JEN.DE,Jenoptik,de,MDAX,^MDAXI,2026-12-14
-JUN3.DE,Jungheinrich,de,MDAX,^MDAXI,2026-12-14
-SDF.DE,K+S,de,MDAX,^MDAXI,2026-12-14
-KGX.DE,KION Group,de,MDAX,^MDAXI,2026-12-14
-KBX.DE,Knorr-Bremse,de,MDAX,^MDAXI,2026-12-14
-KRN.DE,Krones,de,MDAX,^MDAXI,2026-12-14
-LXS.DE,Lanxess,de,MDAX,^MDAXI,2026-12-14
-LEG.DE,LEG Immobilien,de,MDAX,^MDAXI,2026-12-14
-NEM.DE,Nemetschek,de,MDAX,^MDAXI,2026-12-14
-NDX1.DE,Nordex,de,MDAX,^MDAXI,2026-12-14
-PUM.DE,Puma,de,MDAX,^MDAXI,2026-12-14
-RAA.DE,Rational,de,MDAX,^MDAXI,2026-12-14
-RDC.DE,Redcare Pharmacy,de,MDAX,^MDAXI,2026-12-14
-RRTL.DE,RTL Group,de,MDAX,^MDAXI,2026-12-14
-WAF.DE,Siltronic,de,MDAX,^MDAXI,2026-12-14
-STM.DE,Stabilus,de,MDAX,^MDAXI,2026-12-14
-SAX.DE,Ströer,de,MDAX,^MDAXI,2026-12-14
-TEG.DE,TAG Tegernsee Immobilien und Beteiligung,de,MDAX,^MDAXI,2026-12-14
-TLX.DE,Talanx,de,MDAX,^MDAXI,2026-12-14
-TMV.DE,TeamViewer,de,MDAX,^MDAXI,2026-12-14
-TKA.DE,ThyssenKrupp,de,MDAX,^MDAXI,2026-12-14
-8TRA.DE,Traton,de,MDAX,^MDAXI,2026-12-14
-TUI1.DE,TUI,de,MDAX,^MDAXI,2026-12-14
-UTDI.DE,United Internet,de,MDAX,^MDAXI,2026-12-14
-WCH.DE,Wacker Chemie,de,MDAX,^MDAXI,2026-12-14
-AOF.DE,Atoss Software AG,de,TecDAX,^TECDAX,2026-12-14
-DRW3.DE,Drägerwerk AG & Co. KGaA,de,TecDAX,^TECDAX,2026-12-14
-EUZ.DE,Eckert & Ziegler Strahlen- und Medizintechnik AG,de,TecDAX,^TECDAX,2026-12-14
-ELG.DE,Elmos Semiconductor SE,de,TecDAX,^TECDAX,2026-12-14
-IOS.DE,Ionos SE,de,TecDAX,^TECDAX,2026-12-14
-KTN.DE,Kontron AG,de,TecDAX,^TECDAX,2026-12-14
-OHB.DE,OHB SE,de,TecDAX,^TECDAX,2026-12-14
-OBCK.DE,Ottobock SE & Co. KGaA,de,TecDAX,^TECDAX,2026-12-14
-TPE.DE,PVA TePla AG,de,TecDAX,^TECDAX,2026-12-14
-SRT3.DE,Sartorius AG,de,TecDAX,^TECDAX,2026-12-14
-S92.DE,SMA Solar Technology AG,de,TecDAX,^TECDAX,2026-12-14
-SMHN.DE,Suss Microtec SE,de,TecDAX,^TECDAX,2026-12-14
-VBK.DE,Verbio SE,de,TecDAX,^TECDAX,2026-12-14
-MMM,3M,us,S&P 500,^GSPC,2026-12-14
-AOS,A. O. Smith,us,S&P 500,^GSPC,2026-12-14
-ABT,Abbott Laboratories,us,S&P 500,^GSPC,2026-12-14
-ABBV,AbbVie,us,S&P 500,^GSPC,2026-12-14
-ACN,Accenture,us,S&P 500,^GSPC,2026-12-14
-ADBE,Adobe Inc.,us,S&P 500,^GSPC,2026-12-14
-AMD,Advanced Micro Devices,us,S&P 500,^GSPC,2026-12-14
-AFL,Aflac,us,S&P 500,^GSPC,2026-12-14
-A,Agilent Technologies,us,S&P 500,^GSPC,2026-12-14
-APD,Air Products,us,S&P 500,^GSPC,2026-12-14
-ABNB,Airbnb,us,S&P 500,^GSPC,2026-12-14
-AKAM,Akamai Technologies,us,S&P 500,^GSPC,2026-12-14
-ALB,Albemarle Corporation,us,S&P 500,^GSPC,2026-12-14
-ARE,Alexandria Real Estate Equities,us,S&P 500,^GSPC,2026-12-14
-ALGN,Align Technology,us,S&P 500,^GSPC,2026-12-14
-ALLE,Allegion,us,S&P 500,^GSPC,2026-12-14
-LNT,Alliant Energy,us,S&P 500,^GSPC,2026-12-14
-ALL,Allstate,us,S&P 500,^GSPC,2026-12-14
-GOOGL,Alphabet Inc. (Class A),us,S&P 500,^GSPC,2026-12-14
-GOOG,Alphabet Inc. (Class C),us,S&P 500,^GSPC,2026-12-14
-MO,Altria,us,S&P 500,^GSPC,2026-12-14
-AMZN,Amazon,us,S&P 500,^GSPC,2026-12-14
-AMCR,Amcor,us,S&P 500,^GSPC,2026-12-14
-AEE,Ameren,us,S&P 500,^GSPC,2026-12-14
-AEP,American Electric Power,us,S&P 500,^GSPC,2026-12-14
-AXP,American Express,us,S&P 500,^GSPC,2026-12-14
-AIG,American International Group,us,S&P 500,^GSPC,2026-12-14
-AMT,American Tower,us,S&P 500,^GSPC,2026-12-14
-AWK,American Water Works,us,S&P 500,^GSPC,2026-12-14
-AMP,Ameriprise Financial,us,S&P 500,^GSPC,2026-12-14
-AME,Ametek,us,S&P 500,^GSPC,2026-12-14
-AMGN,Amgen,us,S&P 500,^GSPC,2026-12-14
-APH,Amphenol,us,S&P 500,^GSPC,2026-12-14
-ADI,Analog Devices,us,S&P 500,^GSPC,2026-12-14
-AON,Aon plc,us,S&P 500,^GSPC,2026-12-14
-APA,APA Corporation,us,S&P 500,^GSPC,2026-12-14
-APO,Apollo Global Management,us,S&P 500,^GSPC,2026-12-14
-AAPL,Apple Inc.,us,S&P 500,^GSPC,2026-12-14
-AMAT,Applied Materials,us,S&P 500,^GSPC,2026-12-14
-APP,AppLovin,us,S&P 500,^GSPC,2026-12-14
-APTV,Aptiv,us,S&P 500,^GSPC,2026-12-14
-ACGL,Arch Capital Group,us,S&P 500,^GSPC,2026-12-14
-ADM,Archer Daniels Midland,us,S&P 500,^GSPC,2026-12-14
-ARES,Ares Management,us,S&P 500,^GSPC,2026-12-14
-ANET,Arista Networks,us,S&P 500,^GSPC,2026-12-14
-AJG,Arthur J. Gallagher & Co.,us,S&P 500,^GSPC,2026-12-14
-AIZ,Assurant,us,S&P 500,^GSPC,2026-12-14
-T,AT&T,us,S&P 500,^GSPC,2026-12-14
-ATO,Atmos Energy,us,S&P 500,^GSPC,2026-12-14
-ADSK,Autodesk,us,S&P 500,^GSPC,2026-12-14
-ADP,Automatic Data Processing,us,S&P 500,^GSPC,2026-12-14
-AZO,AutoZone,us,S&P 500,^GSPC,2026-12-14
-AVY,Avery Dennison,us,S&P 500,^GSPC,2026-12-14
-AXON,Axon Enterprise,us,S&P 500,^GSPC,2026-12-14
-BKR,Baker Hughes,us,S&P 500,^GSPC,2026-12-14
-BALL,Ball Corporation,us,S&P 500,^GSPC,2026-12-14
-BAC,Bank of America,us,S&P 500,^GSPC,2026-12-14
-BAX,Baxter International,us,S&P 500,^GSPC,2026-12-14
-BDX,Becton Dickinson,us,S&P 500,^GSPC,2026-12-14
-BRK-B,Berkshire Hathaway,us,S&P 500,^GSPC,2026-12-14
-BBY,Best Buy,us,S&P 500,^GSPC,2026-12-14
-BIIB,Biogen,us,S&P 500,^GSPC,2026-12-14
-BLK,BlackRock,us,S&P 500,^GSPC,2026-12-14
-BX,Blackstone Inc.,us,S&P 500,^GSPC,2026-12-14
-XYZ,"Block, Inc.",us,S&P 500,^GSPC,2026-12-14
-BE,Bloom Energy,us,S&P 500,^GSPC,2026-12-14
-BNY,BNY Mellon,us,S&P 500,^GSPC,2026-12-14
-BA,Boeing,us,S&P 500,^GSPC,2026-12-14
-BKNG,Booking Holdings,us,S&P 500,^GSPC,2026-12-14
-BSX,Boston Scientific,us,S&P 500,^GSPC,2026-12-14
-BMY,Bristol Myers Squibb,us,S&P 500,^GSPC,2026-12-14
-AVGO,Broadcom,us,S&P 500,^GSPC,2026-12-14
-BR,Broadridge Financial Solutions,us,S&P 500,^GSPC,2026-12-14
-BRO,Brown & Brown,us,S&P 500,^GSPC,2026-12-14
-BF-B,Brown–Forman,us,S&P 500,^GSPC,2026-12-14
-BG,Bunge Global,us,S&P 500,^GSPC,2026-12-14
-BXP,"BXP, Inc.",us,S&P 500,^GSPC,2026-12-14
-CHRW,C.H. Robinson,us,S&P 500,^GSPC,2026-12-14
-CDNS,Cadence Design Systems,us,S&P 500,^GSPC,2026-12-14
-CPT,Camden Property Trust,us,S&P 500,^GSPC,2026-12-14
-COF,Capital One,us,S&P 500,^GSPC,2026-12-14
-CAH,Cardinal Health,us,S&P 500,^GSPC,2026-12-14
-CCL,Carnival Corporation,us,S&P 500,^GSPC,2026-12-14
-CARR,Carrier Global,us,S&P 500,^GSPC,2026-12-14
-CVNA,Carvana,us,S&P 500,^GSPC,2026-12-14
-CASY,Casey's,us,S&P 500,^GSPC,2026-12-14
-CAT,Caterpillar Inc.,us,S&P 500,^GSPC,2026-12-14
-CBOE,Cboe Global Markets,us,S&P 500,^GSPC,2026-12-14
-CBRE,CBRE Group,us,S&P 500,^GSPC,2026-12-14
-CDW,CDW Corporation,us,S&P 500,^GSPC,2026-12-14
-COR,Cencora,us,S&P 500,^GSPC,2026-12-14
-CNC,Centene Corporation,us,S&P 500,^GSPC,2026-12-14
-CNP,CenterPoint Energy,us,S&P 500,^GSPC,2026-12-14
-CF,CF Industries,us,S&P 500,^GSPC,2026-12-14
-CRL,Charles River Laboratories,us,S&P 500,^GSPC,2026-12-14
-SCHW,Charles Schwab Corporation,us,S&P 500,^GSPC,2026-12-14
-CHTR,Charter Communications,us,S&P 500,^GSPC,2026-12-14
-CVX,Chevron Corporation,us,S&P 500,^GSPC,2026-12-14
-CMG,Chipotle Mexican Grill,us,S&P 500,^GSPC,2026-12-14
-CB,Chubb Limited,us,S&P 500,^GSPC,2026-12-14
-CHD,Church & Dwight,us,S&P 500,^GSPC,2026-12-14
-CIEN,Ciena,us,S&P 500,^GSPC,2026-12-14
-CI,Cigna,us,S&P 500,^GSPC,2026-12-14
-CINF,Cincinnati Financial,us,S&P 500,^GSPC,2026-12-14
-CTAS,Cintas,us,S&P 500,^GSPC,2026-12-14
-CSCO,Cisco,us,S&P 500,^GSPC,2026-12-14
-C,Citigroup,us,S&P 500,^GSPC,2026-12-14
-CFG,Citizens Financial Group,us,S&P 500,^GSPC,2026-12-14
-CLX,Clorox,us,S&P 500,^GSPC,2026-12-14
-CME,CME Group,us,S&P 500,^GSPC,2026-12-14
-CMS,CMS Energy,us,S&P 500,^GSPC,2026-12-14
-KO,Coca-Cola Company (The),us,S&P 500,^GSPC,2026-12-14
-CTSH,Cognizant,us,S&P 500,^GSPC,2026-12-14
-COHR,Coherent Corp.,us,S&P 500,^GSPC,2026-12-14
-COIN,Coinbase,us,S&P 500,^GSPC,2026-12-14
-CL,Colgate-Palmolive,us,S&P 500,^GSPC,2026-12-14
-CMCSA,Comcast,us,S&P 500,^GSPC,2026-12-14
-FIX,Comfort Systems USA,us,S&P 500,^GSPC,2026-12-14
-COP,ConocoPhillips,us,S&P 500,^GSPC,2026-12-14
-ED,Consolidated Edison,us,S&P 500,^GSPC,2026-12-14
-STZ,Constellation Brands,us,S&P 500,^GSPC,2026-12-14
-CEG,Constellation Energy,us,S&P 500,^GSPC,2026-12-14
-COO,Cooper Companies (The),us,S&P 500,^GSPC,2026-12-14
-CPRT,Copart,us,S&P 500,^GSPC,2026-12-14
-GLW,Corning Inc.,us,S&P 500,^GSPC,2026-12-14
-CPAY,Corpay,us,S&P 500,^GSPC,2026-12-14
-CSGP,CoStar Group,us,S&P 500,^GSPC,2026-12-14
-COST,Costco,us,S&P 500,^GSPC,2026-12-14
-CRH,CRH plc,us,S&P 500,^GSPC,2026-12-14
-CRWD,CrowdStrike,us,S&P 500,^GSPC,2026-12-14
-CCI,Crown Castle,us,S&P 500,^GSPC,2026-12-14
-CSX,CSX Corporation,us,S&P 500,^GSPC,2026-12-14
-CMI,Cummins,us,S&P 500,^GSPC,2026-12-14
-CVS,CVS Health,us,S&P 500,^GSPC,2026-12-14
-DHR,Danaher Corporation,us,S&P 500,^GSPC,2026-12-14
-DRI,Darden Restaurants,us,S&P 500,^GSPC,2026-12-14
-DDOG,Datadog,us,S&P 500,^GSPC,2026-12-14
-DVA,DaVita,us,S&P 500,^GSPC,2026-12-14
-DECK,Deckers Brands,us,S&P 500,^GSPC,2026-12-14
-DE,Deere & Company,us,S&P 500,^GSPC,2026-12-14
-DELL,Dell Technologies,us,S&P 500,^GSPC,2026-12-14
-DAL,Delta Air Lines,us,S&P 500,^GSPC,2026-12-14
-DVN,Devon Energy,us,S&P 500,^GSPC,2026-12-14
-DXCM,Dexcom,us,S&P 500,^GSPC,2026-12-14
-FANG,Diamondback Energy,us,S&P 500,^GSPC,2026-12-14
-DLR,Digital Realty,us,S&P 500,^GSPC,2026-12-14
-DG,Dollar General,us,S&P 500,^GSPC,2026-12-14
-DLTR,Dollar Tree,us,S&P 500,^GSPC,2026-12-14
-D,Dominion Energy,us,S&P 500,^GSPC,2026-12-14
-DPZ,Domino's,us,S&P 500,^GSPC,2026-12-14
-DASH,DoorDash,us,S&P 500,^GSPC,2026-12-14
-DOV,Dover Corporation,us,S&P 500,^GSPC,2026-12-14
-DOW,Dow Inc.,us,S&P 500,^GSPC,2026-12-14
-DHI,D. R. Horton,us,S&P 500,^GSPC,2026-12-14
-DTE,DTE Energy,us,S&P 500,^GSPC,2026-12-14
-DUK,Duke Energy,us,S&P 500,^GSPC,2026-12-14
-DD,DuPont,us,S&P 500,^GSPC,2026-12-14
-ETN,Eaton Corporation,us,S&P 500,^GSPC,2026-12-14
-EBAY,eBay Inc.,us,S&P 500,^GSPC,2026-12-14
-ECHO,EchoStar,us,S&P 500,^GSPC,2026-12-14
-ECL,Ecolab,us,S&P 500,^GSPC,2026-12-14
-EIX,Edison International,us,S&P 500,^GSPC,2026-12-14
-EW,Edwards Lifesciences,us,S&P 500,^GSPC,2026-12-14
-ELV,Elevance Health,us,S&P 500,^GSPC,2026-12-14
-EME,Emcor,us,S&P 500,^GSPC,2026-12-14
-EMR,Emerson Electric,us,S&P 500,^GSPC,2026-12-14
-ETR,Entergy,us,S&P 500,^GSPC,2026-12-14
-EOG,EOG Resources,us,S&P 500,^GSPC,2026-12-14
-EQT,EQT Corporation,us,S&P 500,^GSPC,2026-12-14
-EFX,Equifax,us,S&P 500,^GSPC,2026-12-14
-EQIX,Equinix,us,S&P 500,^GSPC,2026-12-14
-ERIE,Erie Indemnity,us,S&P 500,^GSPC,2026-12-14
-ESS,Essex Property Trust,us,S&P 500,^GSPC,2026-12-14
-EL,Estée Lauder Companies (The),us,S&P 500,^GSPC,2026-12-14
-EG,Everest Group,us,S&P 500,^GSPC,2026-12-14
-EVRG,Evergy,us,S&P 500,^GSPC,2026-12-14
-P,Everpure,us,S&P 500,^GSPC,2026-12-14
-ES,Eversource Energy,us,S&P 500,^GSPC,2026-12-14
-EXC,Exelon,us,S&P 500,^GSPC,2026-12-14
-EXE,Expand Energy,us,S&P 500,^GSPC,2026-12-14
-EXPE,Expedia Group,us,S&P 500,^GSPC,2026-12-14
-EXPD,Expeditors International,us,S&P 500,^GSPC,2026-12-14
-EXR,Extra Space Storage,us,S&P 500,^GSPC,2026-12-14
-XOM,ExxonMobil,us,S&P 500,^GSPC,2026-12-14
-FFIV,"F5, Inc.",us,S&P 500,^GSPC,2026-12-14
-FDS,FactSet,us,S&P 500,^GSPC,2026-12-14
-FICO,Fair Isaac,us,S&P 500,^GSPC,2026-12-14
-FAST,Fastenal,us,S&P 500,^GSPC,2026-12-14
-FRT,Federal Realty Investment Trust,us,S&P 500,^GSPC,2026-12-14
-FDX,FedEx,us,S&P 500,^GSPC,2026-12-14
-FDXF,FedEx Freight,us,S&P 500,^GSPC,2026-12-14
-FERG,Ferguson Enterprises,us,S&P 500,^GSPC,2026-12-14
-FIS,Fidelity National Information Services,us,S&P 500,^GSPC,2026-12-14
-FITB,Fifth Third Bancorp,us,S&P 500,^GSPC,2026-12-14
-FSLR,First Solar,us,S&P 500,^GSPC,2026-12-14
-FE,FirstEnergy,us,S&P 500,^GSPC,2026-12-14
-FISV,Fiserv,us,S&P 500,^GSPC,2026-12-14
-FLEX,Flex Ltd.,us,S&P 500,^GSPC,2026-12-14
-F,Ford Motor Company,us,S&P 500,^GSPC,2026-12-14
-FTNT,Fortinet,us,S&P 500,^GSPC,2026-12-14
-FTV,Fortive,us,S&P 500,^GSPC,2026-12-14
-FOXA,Fox Corporation (Class A),us,S&P 500,^GSPC,2026-12-14
-FOX,Fox Corporation (Class B),us,S&P 500,^GSPC,2026-12-14
-BEN,Franklin Resources,us,S&P 500,^GSPC,2026-12-14
-FCX,Freeport-McMoRan,us,S&P 500,^GSPC,2026-12-14
-GRMN,Garmin,us,S&P 500,^GSPC,2026-12-14
-IT,Gartner,us,S&P 500,^GSPC,2026-12-14
-GE,GE Aerospace,us,S&P 500,^GSPC,2026-12-14
-GEHC,GE HealthCare,us,S&P 500,^GSPC,2026-12-14
-GEV,GE Vernova,us,S&P 500,^GSPC,2026-12-14
-GEN,Gen Digital,us,S&P 500,^GSPC,2026-12-14
-GNRC,Generac,us,S&P 500,^GSPC,2026-12-14
-GD,General Dynamics,us,S&P 500,^GSPC,2026-12-14
-GIS,General Mills,us,S&P 500,^GSPC,2026-12-14
-GM,General Motors,us,S&P 500,^GSPC,2026-12-14
-GPC,Genuine Parts Company,us,S&P 500,^GSPC,2026-12-14
-GILD,Gilead Sciences,us,S&P 500,^GSPC,2026-12-14
-GPN,Global Payments,us,S&P 500,^GSPC,2026-12-14
-GL,Globe Life,us,S&P 500,^GSPC,2026-12-14
-GDDY,GoDaddy,us,S&P 500,^GSPC,2026-12-14
-GS,Goldman Sachs,us,S&P 500,^GSPC,2026-12-14
-HAL,Halliburton,us,S&P 500,^GSPC,2026-12-14
-HIG,Hartford (The),us,S&P 500,^GSPC,2026-12-14
-HAS,Hasbro,us,S&P 500,^GSPC,2026-12-14
-HCA,HCA Healthcare,us,S&P 500,^GSPC,2026-12-14
-DOC,Healthpeak Properties,us,S&P 500,^GSPC,2026-12-14
-HSIC,Henry Schein,us,S&P 500,^GSPC,2026-12-14
-HSY,Hershey Company (The),us,S&P 500,^GSPC,2026-12-14
-HPE,Hewlett Packard Enterprise,us,S&P 500,^GSPC,2026-12-14
-HLT,Hilton Worldwide,us,S&P 500,^GSPC,2026-12-14
-HD,Home Depot (The),us,S&P 500,^GSPC,2026-12-14
-HONA,Honeywell Aerospace,us,S&P 500,^GSPC,2026-12-14
-HON,Honeywell Technologies,us,S&P 500,^GSPC,2026-12-14
-HRL,Hormel Foods,us,S&P 500,^GSPC,2026-12-14
-HST,Host Hotels & Resorts,us,S&P 500,^GSPC,2026-12-14
-HWM,Howmet Aerospace,us,S&P 500,^GSPC,2026-12-14
-HPQ,HP Inc.,us,S&P 500,^GSPC,2026-12-14
-HUBB,Hubbell Incorporated,us,S&P 500,^GSPC,2026-12-14
-HUM,Humana,us,S&P 500,^GSPC,2026-12-14
-HBAN,Huntington Bancshares,us,S&P 500,^GSPC,2026-12-14
-HII,Huntington Ingalls Industries,us,S&P 500,^GSPC,2026-12-14
-IBM,IBM,us,S&P 500,^GSPC,2026-12-14
-IEX,IDEX Corporation,us,S&P 500,^GSPC,2026-12-14
-IDXX,Idexx Laboratories,us,S&P 500,^GSPC,2026-12-14
-ITW,Illinois Tool Works,us,S&P 500,^GSPC,2026-12-14
-ILMN,"Illumina, Inc.",us,S&P 500,^GSPC,2026-12-14
-INCY,Incyte,us,S&P 500,^GSPC,2026-12-14
-IR,Ingersoll Rand,us,S&P 500,^GSPC,2026-12-14
-PODD,Insulet Corporation,us,S&P 500,^GSPC,2026-12-14
-INTC,Intel,us,S&P 500,^GSPC,2026-12-14
-IBKR,Interactive Brokers,us,S&P 500,^GSPC,2026-12-14
-ICE,Intercontinental Exchange,us,S&P 500,^GSPC,2026-12-14
-IFF,International Flavors & Fragrances,us,S&P 500,^GSPC,2026-12-14
-IP,International Paper,us,S&P 500,^GSPC,2026-12-14
-INTU,Intuit,us,S&P 500,^GSPC,2026-12-14
-ISRG,Intuitive Surgical,us,S&P 500,^GSPC,2026-12-14
-IVZ,Invesco,us,S&P 500,^GSPC,2026-12-14
-INVH,Invitation Homes,us,S&P 500,^GSPC,2026-12-14
-IQV,IQVIA,us,S&P 500,^GSPC,2026-12-14
-IRM,Iron Mountain,us,S&P 500,^GSPC,2026-12-14
-JBHT,J.B. Hunt,us,S&P 500,^GSPC,2026-12-14
-JBL,Jabil,us,S&P 500,^GSPC,2026-12-14
-JKHY,Jack Henry & Associates,us,S&P 500,^GSPC,2026-12-14
-J,Jacobs Solutions,us,S&P 500,^GSPC,2026-12-14
-JNJ,Johnson & Johnson,us,S&P 500,^GSPC,2026-12-14
-JCI,Johnson Controls,us,S&P 500,^GSPC,2026-12-14
-JPM,JPMorgan Chase,us,S&P 500,^GSPC,2026-12-14
-KDP,Keurig Dr Pepper,us,S&P 500,^GSPC,2026-12-14
-KEY,KeyCorp,us,S&P 500,^GSPC,2026-12-14
-KEYS,Keysight Technologies,us,S&P 500,^GSPC,2026-12-14
-KMB,Kimberly-Clark,us,S&P 500,^GSPC,2026-12-14
-KIM,Kimco Realty,us,S&P 500,^GSPC,2026-12-14
-KMI,Kinder Morgan,us,S&P 500,^GSPC,2026-12-14
-KKR,KKR & Co.,us,S&P 500,^GSPC,2026-12-14
-KLAC,KLA Corporation,us,S&P 500,^GSPC,2026-12-14
-KHC,Kraft Heinz,us,S&P 500,^GSPC,2026-12-14
-KR,Kroger,us,S&P 500,^GSPC,2026-12-14
-LHX,L3Harris,us,S&P 500,^GSPC,2026-12-14
-LH,Labcorp,us,S&P 500,^GSPC,2026-12-14
-LRCX,Lam Research,us,S&P 500,^GSPC,2026-12-14
-LVS,Las Vegas Sands,us,S&P 500,^GSPC,2026-12-14
-LDOS,Leidos,us,S&P 500,^GSPC,2026-12-14
-LEN,Lennar,us,S&P 500,^GSPC,2026-12-14
-LII,Lennox International,us,S&P 500,^GSPC,2026-12-14
-LLY,Lilly (Eli),us,S&P 500,^GSPC,2026-12-14
-LIN,Linde plc,us,S&P 500,^GSPC,2026-12-14
-LYV,Live Nation Entertainment,us,S&P 500,^GSPC,2026-12-14
-LMT,Lockheed Martin,us,S&P 500,^GSPC,2026-12-14
-L,Loews Corporation,us,S&P 500,^GSPC,2026-12-14
-LOW,Lowe's,us,S&P 500,^GSPC,2026-12-14
-LULU,Lululemon Athletica,us,S&P 500,^GSPC,2026-12-14
-LITE,Lumentum,us,S&P 500,^GSPC,2026-12-14
-LYB,LyondellBasell,us,S&P 500,^GSPC,2026-12-14
-MTB,M&T Bank,us,S&P 500,^GSPC,2026-12-14
-MPC,Marathon Petroleum,us,S&P 500,^GSPC,2026-12-14
-MAR,Marriott International,us,S&P 500,^GSPC,2026-12-14
-MRSH,Marsh McLennan,us,S&P 500,^GSPC,2026-12-14
-MLM,Martin Marietta Materials,us,S&P 500,^GSPC,2026-12-14
-MRVL,Marvell Technology,us,S&P 500,^GSPC,2026-12-14
-MAS,Masco,us,S&P 500,^GSPC,2026-12-14
-MA,Mastercard,us,S&P 500,^GSPC,2026-12-14
-MKC,McCormick & Company,us,S&P 500,^GSPC,2026-12-14
-MCD,McDonald's,us,S&P 500,^GSPC,2026-12-14
-MCK,McKesson,us,S&P 500,^GSPC,2026-12-14
-MDT,Medtronic,us,S&P 500,^GSPC,2026-12-14
-MRK,Merck & Co.,us,S&P 500,^GSPC,2026-12-14
-META,Meta Platforms,us,S&P 500,^GSPC,2026-12-14
-MET,MetLife,us,S&P 500,^GSPC,2026-12-14
-MTD,Mettler Toledo,us,S&P 500,^GSPC,2026-12-14
-MGM,MGM Resorts,us,S&P 500,^GSPC,2026-12-14
-MCHP,Microchip Technology,us,S&P 500,^GSPC,2026-12-14
-MU,Micron Technology,us,S&P 500,^GSPC,2026-12-14
-MSFT,Microsoft,us,S&P 500,^GSPC,2026-12-14
-MAA,Mid-America Apartment Communities,us,S&P 500,^GSPC,2026-12-14
-MRNA,Moderna,us,S&P 500,^GSPC,2026-12-14
-MDLZ,Mondelez International,us,S&P 500,^GSPC,2026-12-14
-MPWR,Monolithic Power Systems,us,S&P 500,^GSPC,2026-12-14
-MNST,Monster Beverage,us,S&P 500,^GSPC,2026-12-14
-MCO,Moody's Corporation,us,S&P 500,^GSPC,2026-12-14
-MS,Morgan Stanley,us,S&P 500,^GSPC,2026-12-14
-MOS,Mosaic Company (The),us,S&P 500,^GSPC,2026-12-14
-MSI,Motorola Solutions,us,S&P 500,^GSPC,2026-12-14
-MSCI,MSCI,us,S&P 500,^GSPC,2026-12-14
-NDAQ,"Nasdaq, Inc.",us,S&P 500,^GSPC,2026-12-14
-NTAP,NetApp,us,S&P 500,^GSPC,2026-12-14
-NFLX,Netflix,us,S&P 500,^GSPC,2026-12-14
-NEM,Newmont,us,S&P 500,^GSPC,2026-12-14
-NWSA,News Corp (Class A),us,S&P 500,^GSPC,2026-12-14
-NWS,News Corp (Class B),us,S&P 500,^GSPC,2026-12-14
-NEE,NextEra Energy,us,S&P 500,^GSPC,2026-12-14
-NKE,"Nike, Inc.",us,S&P 500,^GSPC,2026-12-14
-NI,NiSource,us,S&P 500,^GSPC,2026-12-14
-NDSN,Nordson Corporation,us,S&P 500,^GSPC,2026-12-14
-NSC,Norfolk Southern,us,S&P 500,^GSPC,2026-12-14
-NTRS,Northern Trust,us,S&P 500,^GSPC,2026-12-14
-NOC,Northrop Grumman,us,S&P 500,^GSPC,2026-12-14
-NCLH,Norwegian Cruise Line Holdings,us,S&P 500,^GSPC,2026-12-14
-NRG,NRG Energy,us,S&P 500,^GSPC,2026-12-14
-NUE,Nucor,us,S&P 500,^GSPC,2026-12-14
-NVDA,Nvidia,us,S&P 500,^GSPC,2026-12-14
-NVR,"NVR, Inc.",us,S&P 500,^GSPC,2026-12-14
-NXPI,NXP Semiconductors,us,S&P 500,^GSPC,2026-12-14
-ORLY,O'Reilly Automotive,us,S&P 500,^GSPC,2026-12-14
-OXY,Occidental Petroleum,us,S&P 500,^GSPC,2026-12-14
-OKTA,"Okta, Inc.",us,S&P 500,^GSPC,2026-12-14
-ODFL,Old Dominion,us,S&P 500,^GSPC,2026-12-14
-OMC,Omnicom Group,us,S&P 500,^GSPC,2026-12-14
-ON,ON Semiconductor,us,S&P 500,^GSPC,2026-12-14
-OKE,Oneok,us,S&P 500,^GSPC,2026-12-14
-ORCL,Oracle Corporation,us,S&P 500,^GSPC,2026-12-14
-OTIS,Otis Worldwide,us,S&P 500,^GSPC,2026-12-14
-PCAR,Paccar,us,S&P 500,^GSPC,2026-12-14
-PKG,Packaging Corporation of America,us,S&P 500,^GSPC,2026-12-14
-PLTR,Palantir Technologies,us,S&P 500,^GSPC,2026-12-14
-PANW,Palo Alto Networks,us,S&P 500,^GSPC,2026-12-14
-PH,Parker Hannifin,us,S&P 500,^GSPC,2026-12-14
-PAYX,Paychex,us,S&P 500,^GSPC,2026-12-14
-PYPL,PayPal,us,S&P 500,^GSPC,2026-12-14
-PNR,Pentair,us,S&P 500,^GSPC,2026-12-14
-PEP,PepsiCo,us,S&P 500,^GSPC,2026-12-14
-PFE,Pfizer,us,S&P 500,^GSPC,2026-12-14
-PCG,PG&E Corporation,us,S&P 500,^GSPC,2026-12-14
-PM,Philip Morris International,us,S&P 500,^GSPC,2026-12-14
-PSX,Phillips 66,us,S&P 500,^GSPC,2026-12-14
-PNW,Pinnacle West Capital,us,S&P 500,^GSPC,2026-12-14
-PNC,PNC Financial Services,us,S&P 500,^GSPC,2026-12-14
-PPG,PPG Industries,us,S&P 500,^GSPC,2026-12-14
-PPL,PPL Corporation,us,S&P 500,^GSPC,2026-12-14
-PFG,Principal Financial Group,us,S&P 500,^GSPC,2026-12-14
-PG,Procter & Gamble,us,S&P 500,^GSPC,2026-12-14
-PGR,Progressive Corporation,us,S&P 500,^GSPC,2026-12-14
-PLD,Prologis,us,S&P 500,^GSPC,2026-12-14
-PRU,Prudential Financial,us,S&P 500,^GSPC,2026-12-14
-PTC,PTC Inc.,us,S&P 500,^GSPC,2026-12-14
-PEG,Public Service Enterprise Group,us,S&P 500,^GSPC,2026-12-14
-PSA,Public Storage,us,S&P 500,^GSPC,2026-12-14
-PHM,PulteGroup,us,S&P 500,^GSPC,2026-12-14
-Q,Qnity Electronics,us,S&P 500,^GSPC,2026-12-14
-QCOM,Qualcomm,us,S&P 500,^GSPC,2026-12-14
-PWR,Quanta Services,us,S&P 500,^GSPC,2026-12-14
-DGX,Quest Diagnostics,us,S&P 500,^GSPC,2026-12-14
-RL,Ralph Lauren Corporation,us,S&P 500,^GSPC,2026-12-14
-RJF,Raymond James Financial,us,S&P 500,^GSPC,2026-12-14
-RDDT,Reddit,us,S&P 500,^GSPC,2026-12-14
-O,Realty Income,us,S&P 500,^GSPC,2026-12-14
-REG,Regency Centers,us,S&P 500,^GSPC,2026-12-14
-REGN,Regeneron Pharmaceuticals,us,S&P 500,^GSPC,2026-12-14
-RF,Regions Financial Corporation,us,S&P 500,^GSPC,2026-12-14
-RSG,Republic Services,us,S&P 500,^GSPC,2026-12-14
-RMD,ResMed,us,S&P 500,^GSPC,2026-12-14
-RVTY,Revvity,us,S&P 500,^GSPC,2026-12-14
-HOOD,Robinhood Markets,us,S&P 500,^GSPC,2026-12-14
-RKT,Rocket Companies,us,S&P 500,^GSPC,2026-12-14
-ROK,Rockwell Automation,us,S&P 500,^GSPC,2026-12-14
-ROL,"Rollins, Inc.",us,S&P 500,^GSPC,2026-12-14
-ROP,Roper Technologies,us,S&P 500,^GSPC,2026-12-14
-ROST,Ross Stores,us,S&P 500,^GSPC,2026-12-14
-RCL,Royal Caribbean Group,us,S&P 500,^GSPC,2026-12-14
-RTX,RTX Corporation,us,S&P 500,^GSPC,2026-12-14
-SPGI,S&P Global,us,S&P 500,^GSPC,2026-12-14
-CRM,Salesforce,us,S&P 500,^GSPC,2026-12-14
-SNDK,Sandisk,us,S&P 500,^GSPC,2026-12-14
-SBAC,SBA Communications,us,S&P 500,^GSPC,2026-12-14
-SLB,Schlumberger,us,S&P 500,^GSPC,2026-12-14
-STX,Seagate Technology,us,S&P 500,^GSPC,2026-12-14
-SRE,Sempra,us,S&P 500,^GSPC,2026-12-14
-NOW,ServiceNow,us,S&P 500,^GSPC,2026-12-14
-SN,SharkNinja,us,S&P 500,^GSPC,2026-12-14
-SHW,Sherwin-Williams,us,S&P 500,^GSPC,2026-12-14
-SPG,Simon Property Group,us,S&P 500,^GSPC,2026-12-14
-SKYD,Skydance,us,S&P 500,^GSPC,2026-12-14
-SWKS,Skyworks Solutions,us,S&P 500,^GSPC,2026-12-14
-SJM,J.M. Smucker Company (The),us,S&P 500,^GSPC,2026-12-14
-SW,Smurfit Westrock,us,S&P 500,^GSPC,2026-12-14
-SNA,Snap-on,us,S&P 500,^GSPC,2026-12-14
-SOLV,Solventum,us,S&P 500,^GSPC,2026-12-14
-SO,Southern Company,us,S&P 500,^GSPC,2026-12-14
-LUV,Southwest Airlines,us,S&P 500,^GSPC,2026-12-14
-SWK,Stanley Black & Decker,us,S&P 500,^GSPC,2026-12-14
-SBUX,Starbucks,us,S&P 500,^GSPC,2026-12-14
-STT,State Street Corporation,us,S&P 500,^GSPC,2026-12-14
-STLD,Steel Dynamics,us,S&P 500,^GSPC,2026-12-14
-STE,Steris,us,S&P 500,^GSPC,2026-12-14
-SYK,Stryker Corporation,us,S&P 500,^GSPC,2026-12-14
-SMCI,Supermicro,us,S&P 500,^GSPC,2026-12-14
-SYF,Synchrony Financial,us,S&P 500,^GSPC,2026-12-14
-SNPS,Synopsys,us,S&P 500,^GSPC,2026-12-14
-SYY,Sysco,us,S&P 500,^GSPC,2026-12-14
-TMUS,T-Mobile US,us,S&P 500,^GSPC,2026-12-14
-TROW,T. Rowe Price,us,S&P 500,^GSPC,2026-12-14
-TTWO,Take-Two Interactive,us,S&P 500,^GSPC,2026-12-14
-TPR,"Tapestry, Inc.",us,S&P 500,^GSPC,2026-12-14
-TRGP,Targa Resources,us,S&P 500,^GSPC,2026-12-14
-TGT,Target Corporation,us,S&P 500,^GSPC,2026-12-14
-TEL,TE Connectivity,us,S&P 500,^GSPC,2026-12-14
-TDY,Teledyne Technologies,us,S&P 500,^GSPC,2026-12-14
-TER,Teradyne,us,S&P 500,^GSPC,2026-12-14
-TSLA,"Tesla, Inc.",us,S&P 500,^GSPC,2026-12-14
-TXN,Texas Instruments,us,S&P 500,^GSPC,2026-12-14
-TPL,Texas Pacific Land Corporation,us,S&P 500,^GSPC,2026-12-14
-TXT,Textron,us,S&P 500,^GSPC,2026-12-14
-TMO,Thermo Fisher Scientific,us,S&P 500,^GSPC,2026-12-14
-TJX,TJX Companies,us,S&P 500,^GSPC,2026-12-14
-TKO,TKO Group Holdings,us,S&P 500,^GSPC,2026-12-14
-TSCO,Tractor Supply,us,S&P 500,^GSPC,2026-12-14
-TT,Trane Technologies,us,S&P 500,^GSPC,2026-12-14
-TDG,TransDigm Group,us,S&P 500,^GSPC,2026-12-14
-TRV,Travelers Companies (The),us,S&P 500,^GSPC,2026-12-14
-TRMB,Trimble Inc.,us,S&P 500,^GSPC,2026-12-14
-TFC,Truist Financial,us,S&P 500,^GSPC,2026-12-14
-TWLO,Twilio,us,S&P 500,^GSPC,2026-12-14
-TYL,Tyler Technologies,us,S&P 500,^GSPC,2026-12-14
-TSN,Tyson Foods,us,S&P 500,^GSPC,2026-12-14
-USB,U.S. Bancorp,us,S&P 500,^GSPC,2026-12-14
-UBER,Uber,us,S&P 500,^GSPC,2026-12-14
-UDR,"UDR, Inc.",us,S&P 500,^GSPC,2026-12-14
-ULTA,Ulta Beauty,us,S&P 500,^GSPC,2026-12-14
-UNP,Union Pacific Corporation,us,S&P 500,^GSPC,2026-12-14
-UAL,United Airlines Holdings,us,S&P 500,^GSPC,2026-12-14
-UPS,United Parcel Service,us,S&P 500,^GSPC,2026-12-14
-URI,United Rentals,us,S&P 500,^GSPC,2026-12-14
-UNH,UnitedHealth Group,us,S&P 500,^GSPC,2026-12-14
-UHS,Universal Health Services,us,S&P 500,^GSPC,2026-12-14
-VLO,Valero Energy,us,S&P 500,^GSPC,2026-12-14
-VEEV,Veeva Systems,us,S&P 500,^GSPC,2026-12-14
-VTR,Ventas,us,S&P 500,^GSPC,2026-12-14
-VLTO,Veralto,us,S&P 500,^GSPC,2026-12-14
-VRSN,Verisign,us,S&P 500,^GSPC,2026-12-14
-VRSK,Verisk Analytics,us,S&P 500,^GSPC,2026-12-14
-VZ,Verizon,us,S&P 500,^GSPC,2026-12-14
-VRTX,Vertex Pharmaceuticals,us,S&P 500,^GSPC,2026-12-14
-VRT,Vertiv,us,S&P 500,^GSPC,2026-12-14
-VTRS,Viatris,us,S&P 500,^GSPC,2026-12-14
-VICI,Vici Properties,us,S&P 500,^GSPC,2026-12-14
-V,Visa Inc.,us,S&P 500,^GSPC,2026-12-14
-VST,Vistra Corp.,us,S&P 500,^GSPC,2026-12-14
-VMRK,Vivmark Residential,us,S&P 500,^GSPC,2026-12-14
-VMC,Vulcan Materials Company,us,S&P 500,^GSPC,2026-12-14
-VYLR,Vylor,us,S&P 500,^GSPC,2026-12-14
-WRB,W. R. Berkley Corporation,us,S&P 500,^GSPC,2026-12-14
-GWW,W. W. Grainger,us,S&P 500,^GSPC,2026-12-14
-WAB,Wabtec,us,S&P 500,^GSPC,2026-12-14
-WMT,Walmart,us,S&P 500,^GSPC,2026-12-14
-DIS,Walt Disney Company (The),us,S&P 500,^GSPC,2026-12-14
-WM,Waste Management,us,S&P 500,^GSPC,2026-12-14
-WAT,Waters Corporation,us,S&P 500,^GSPC,2026-12-14
-WEC,WEC Energy Group,us,S&P 500,^GSPC,2026-12-14
-WFC,Wells Fargo,us,S&P 500,^GSPC,2026-12-14
-WELL,Welltower,us,S&P 500,^GSPC,2026-12-14
-WST,West Pharmaceutical Services,us,S&P 500,^GSPC,2026-12-14
-WDC,Western Digital,us,S&P 500,^GSPC,2026-12-14
-WY,Weyerhaeuser,us,S&P 500,^GSPC,2026-12-14
-WSM,"Williams-Sonoma, Inc.",us,S&P 500,^GSPC,2026-12-14
-WMB,Williams Companies,us,S&P 500,^GSPC,2026-12-14
-WTW,Willis Towers Watson,us,S&P 500,^GSPC,2026-12-14
-WDAY,"Workday, Inc.",us,S&P 500,^GSPC,2026-12-14
-WYNN,Wynn Resorts,us,S&P 500,^GSPC,2026-12-14
-XEL,Xcel Energy,us,S&P 500,^GSPC,2026-12-14
-XYL,Xylem Inc.,us,S&P 500,^GSPC,2026-12-14
-YUM,Yum! Brands,us,S&P 500,^GSPC,2026-12-14
-ZBRA,Zebra Technologies,us,S&P 500,^GSPC,2026-12-14
-ZBH,Zimmer Biomet,us,S&P 500,^GSPC,2026-12-14
-ZTS,Zoetis,us,S&P 500,^GSPC,2026-12-14
-ALAB,Astera Labs,us,Nasdaq 100,^NDX,2026-12-14
-ALNY,Alnylam Pharmaceuticals,us,Nasdaq 100,^NDX,2026-12-14
-ARM,ARM Holdings,us,Nasdaq 100,^NDX,2026-12-14
-ASML,ASML Holding,us,Nasdaq 100,^NDX,2026-12-14
-CCEP,Coca-Cola Europacific Partners,us,Nasdaq 100,^NDX,2026-12-14
-CRWV,CoreWeave,us,Nasdaq 100,^NDX,2026-12-14
-FER,Ferrovial,us,Nasdaq 100,^NDX,2026-12-14
-"GOOG,",Alphabet Inc.,us,Nasdaq 100,^NDX,2026-12-14
-MELI,MercadoLibre,us,Nasdaq 100,^NDX,2026-12-14
-MSTR,Strategy,us,Nasdaq 100,^NDX,2026-12-14
-NBIS,Nebius Group,us,Nasdaq 100,^NDX,2026-12-14
-PDD,Pinduoduo,us,Nasdaq 100,^NDX,2026-12-14
-RLAB,Rocket Lab,us,Nasdaq 100,^NDX,2026-12-14
-SHOP,Shopify,us,Nasdaq 100,^NDX,2026-12-14
-SPCX,SpaceX,us,Nasdaq 100,^NDX,2026-12-14
-TRI,Thomson Reuters,us,Nasdaq 100,^NDX,2026-12-14
+ADS.DE,Adidas,de,DAX,^GDAXI,2026-12-21
+AIR.PA,Airbus,de,DAX,^GDAXI,2026-12-21
+ALV.DE,Allianz,de,DAX,^GDAXI,2026-12-21
+BAS.DE,BASF,de,DAX,^GDAXI,2026-12-21
+BAYN.DE,Bayer,de,DAX,^GDAXI,2026-12-21
+BEI.DE,Beiersdorf,de,DAX,^GDAXI,2026-12-21
+BMW.DE,BMW,de,DAX,^GDAXI,2026-12-21
+BNR.DE,Brenntag,de,DAX,^GDAXI,2026-12-21
+CBK.DE,Commerzbank,de,DAX,^GDAXI,2026-12-21
+CON.DE,Continental,de,DAX,^GDAXI,2026-12-21
+DTG.DE,Daimler Truck,de,DAX,^GDAXI,2026-12-21
+DBK.DE,Deutsche Bank,de,DAX,^GDAXI,2026-12-21
+DB1.DE,Deutsche Börse,de,DAX,^GDAXI,2026-12-21
+DHL.DE,Deutsche Post,de,DAX,^GDAXI,2026-12-21
+DTE.DE,Deutsche Telekom,de,DAX,^GDAXI,2026-12-21
+EOAN.DE,E.ON,de,DAX,^GDAXI,2026-12-21
+FRE.DE,Fresenius,de,DAX,^GDAXI,2026-12-21
+FME.DE,Fresenius Medical Care,de,DAX,^GDAXI,2026-12-21
+G1A.DE,GEA Group,de,DAX,^GDAXI,2026-12-21
+HNR1.DE,Hannover Re,de,DAX,^GDAXI,2026-12-21
+HEI.DE,Heidelberg Materials,de,DAX,^GDAXI,2026-12-21
+HEN3.DE,Henkel,de,DAX,^GDAXI,2026-12-21
+IFX.DE,Infineon Technologies,de,DAX,^GDAXI,2026-12-21
+MBG.DE,Mercedes-Benz Group,de,DAX,^GDAXI,2026-12-21
+MRK.DE,Merck,de,DAX,^GDAXI,2026-12-21
+MTX.DE,MTU Aero Engines,de,DAX,^GDAXI,2026-12-21
+MUV2.DE,Munich Re,de,DAX,^GDAXI,2026-12-21
+PAH3.DE,Porsche SE,de,DAX,^GDAXI,2026-12-21
+QIA.DE,Qiagen,de,DAX,^GDAXI,2026-12-21
+RHM.DE,Rheinmetall,de,DAX,^GDAXI,2026-12-21
+RWE.DE,RWE,de,DAX,^GDAXI,2026-12-21
+SAP.DE,SAP,de,DAX,^GDAXI,2026-12-21
+G24.DE,Scout24,de,DAX,^GDAXI,2026-12-21
+SIE.DE,Siemens,de,DAX,^GDAXI,2026-12-21
+ENR.DE,Siemens Energy,de,DAX,^GDAXI,2026-12-21
+SHL.DE,Siemens Healthineers,de,DAX,^GDAXI,2026-12-21
+SY1.DE,Symrise,de,DAX,^GDAXI,2026-12-21
+VOW3.DE,Volkswagen Group,de,DAX,^GDAXI,2026-12-21
+VNA.DE,Vonovia,de,DAX,^GDAXI,2026-12-21
+ZAL.DE,Zalando,de,DAX,^GDAXI,2026-12-21
+AIXA.DE,Aixtron,de,MDAX,^MDAXI,2026-12-21
+AT1.DE,Aroundtown,de,MDAX,^MDAXI,2026-12-21
+NDA.DE,Aurubis,de,MDAX,^MDAXI,2026-12-21
+BC8.DE,Bechtle,de,MDAX,^MDAXI,2026-12-21
+BFSA.DE,Befesa,de,MDAX,^MDAXI,2026-12-21
+GBF.DE,Bilfinger,de,MDAX,^MDAXI,2026-12-21
+AFX.DE,Carl Zeiss Meditec,de,MDAX,^MDAXI,2026-12-21
+EVD.DE,CTS Eventim,de,MDAX,^MDAXI,2026-12-21
+DHER.DE,Delivery Hero,de,MDAX,^MDAXI,2026-12-21
+LHA.DE,Lufthansa,de,MDAX,^MDAXI,2026-12-21
+ECV.DE,Encavis,de,MDAX,^MDAXI,2026-12-21
+EVK.DE,Evonik,de,MDAX,^MDAXI,2026-12-21
+EVT.DE,Evotec,de,MDAX,^MDAXI,2026-12-21
+FRA.DE,Fraport,de,MDAX,^MDAXI,2026-12-21
+FNTN.DE,Freenet,de,MDAX,^MDAXI,2026-12-21
+FPE3.DE,Fuchs Petrolub,de,MDAX,^MDAXI,2026-12-21
+GXI.DE,Gerresheimer,de,MDAX,^MDAXI,2026-12-21
+HLE.DE,Hella,de,MDAX,^MDAXI,2026-12-21
+HFG.DE,HelloFresh,de,MDAX,^MDAXI,2026-12-21
+HAG.DE,Hensoldt,de,MDAX,^MDAXI,2026-12-21
+HOT.DE,Hochtief,de,MDAX,^MDAXI,2026-12-21
+BOSS.DE,Hugo Boss,de,MDAX,^MDAXI,2026-12-21
+JEN.DE,Jenoptik,de,MDAX,^MDAXI,2026-12-21
+JUN3.DE,Jungheinrich,de,MDAX,^MDAXI,2026-12-21
+SDF.DE,K+S,de,MDAX,^MDAXI,2026-12-21
+KGX.DE,KION Group,de,MDAX,^MDAXI,2026-12-21
+KBX.DE,Knorr-Bremse,de,MDAX,^MDAXI,2026-12-21
+KRN.DE,Krones,de,MDAX,^MDAXI,2026-12-21
+LXS.DE,Lanxess,de,MDAX,^MDAXI,2026-12-21
+LEG.DE,LEG Immobilien,de,MDAX,^MDAXI,2026-12-21
+NEM.DE,Nemetschek,de,MDAX,^MDAXI,2026-12-21
+NDX1.DE,Nordex,de,MDAX,^MDAXI,2026-12-21
+PUM.DE,Puma,de,MDAX,^MDAXI,2026-12-21
+RAA.DE,Rational,de,MDAX,^MDAXI,2026-12-21
+RDC.DE,Redcare Pharmacy,de,MDAX,^MDAXI,2026-12-21
+RRTL.DE,RTL Group,de,MDAX,^MDAXI,2026-12-21
+WAF.DE,Siltronic,de,MDAX,^MDAXI,2026-12-21
+STM.DE,Stabilus,de,MDAX,^MDAXI,2026-12-21
+SAX.DE,Ströer,de,MDAX,^MDAXI,2026-12-21
+TEG.DE,TAG Tegernsee Immobilien und Beteiligung,de,MDAX,^MDAXI,2026-12-21
+TLX.DE,Talanx,de,MDAX,^MDAXI,2026-12-21
+TMV.DE,TeamViewer,de,MDAX,^MDAXI,2026-12-21
+TKA.DE,ThyssenKrupp,de,MDAX,^MDAXI,2026-12-21
+8TRA.DE,Traton,de,MDAX,^MDAXI,2026-12-21
+TUI1.DE,TUI,de,MDAX,^MDAXI,2026-12-21
+UTDI.DE,United Internet,de,MDAX,^MDAXI,2026-12-21
+WCH.DE,Wacker Chemie,de,MDAX,^MDAXI,2026-12-21
+AOF.DE,Atoss Software AG,de,TecDAX,^TECDAX,2026-12-21
+DRW3.DE,Drägerwerk AG & Co. KGaA,de,TecDAX,^TECDAX,2026-12-21
+EUZ.DE,Eckert & Ziegler Strahlen- und Medizintechnik AG,de,TecDAX,^TECDAX,2026-12-21
+ELG.DE,Elmos Semiconductor SE,de,TecDAX,^TECDAX,2026-12-21
+IOS.DE,Ionos SE,de,TecDAX,^TECDAX,2026-12-21
+KTN.DE,Kontron AG,de,TecDAX,^TECDAX,2026-12-21
+OHB.DE,OHB SE,de,TecDAX,^TECDAX,2026-12-21
+OBCK.DE,Ottobock SE & Co. KGaA,de,TecDAX,^TECDAX,2026-12-21
+TPE.DE,PVA TePla AG,de,TecDAX,^TECDAX,2026-12-21
+SRT3.DE,Sartorius AG,de,TecDAX,^TECDAX,2026-12-21
+S92.DE,SMA Solar Technology AG,de,TecDAX,^TECDAX,2026-12-21
+SMHN.DE,Suss Microtec SE,de,TecDAX,^TECDAX,2026-12-21
+VBK.DE,Verbio SE,de,TecDAX,^TECDAX,2026-12-21
+MMM,3M,us,S&P 500,^GSPC,2026-12-21
+AOS,A. O. Smith,us,S&P 500,^GSPC,2026-12-21
+ABT,Abbott Laboratories,us,S&P 500,^GSPC,2026-12-21
+ABBV,AbbVie,us,S&P 500,^GSPC,2026-12-21
+ACN,Accenture,us,S&P 500,^GSPC,2026-12-21
+ADBE,Adobe Inc.,us,S&P 500,^GSPC,2026-12-21
+AMD,Advanced Micro Devices,us,S&P 500,^GSPC,2026-12-21
+AFL,Aflac,us,S&P 500,^GSPC,2026-12-21
+A,Agilent Technologies,us,S&P 500,^GSPC,2026-12-21
+APD,Air Products,us,S&P 500,^GSPC,2026-12-21
+ABNB,Airbnb,us,S&P 500,^GSPC,2026-12-21
+AKAM,Akamai Technologies,us,S&P 500,^GSPC,2026-12-21
+ALB,Albemarle Corporation,us,S&P 500,^GSPC,2026-12-21
+ARE,Alexandria Real Estate Equities,us,S&P 500,^GSPC,2026-12-21
+ALGN,Align Technology,us,S&P 500,^GSPC,2026-12-21
+ALLE,Allegion,us,S&P 500,^GSPC,2026-12-21
+LNT,Alliant Energy,us,S&P 500,^GSPC,2026-12-21
+ALL,Allstate,us,S&P 500,^GSPC,2026-12-21
+GOOGL,Alphabet Inc. (Class A),us,S&P 500,^GSPC,2026-12-21
+GOOG,Alphabet Inc. (Class C),us,S&P 500,^GSPC,2026-12-21
+MO,Altria,us,S&P 500,^GSPC,2026-12-21
+AMZN,Amazon,us,S&P 500,^GSPC,2026-12-21
+AMCR,Amcor,us,S&P 500,^GSPC,2026-12-21
+AEE,Ameren,us,S&P 500,^GSPC,2026-12-21
+AEP,American Electric Power,us,S&P 500,^GSPC,2026-12-21
+AXP,American Express,us,S&P 500,^GSPC,2026-12-21
+AIG,American International Group,us,S&P 500,^GSPC,2026-12-21
+AMT,American Tower,us,S&P 500,^GSPC,2026-12-21
+AWK,American Water Works,us,S&P 500,^GSPC,2026-12-21
+AMP,Ameriprise Financial,us,S&P 500,^GSPC,2026-12-21
+AME,Ametek,us,S&P 500,^GSPC,2026-12-21
+AMGN,Amgen,us,S&P 500,^GSPC,2026-12-21
+APH,Amphenol,us,S&P 500,^GSPC,2026-12-21
+ADI,Analog Devices,us,S&P 500,^GSPC,2026-12-21
+AON,Aon plc,us,S&P 500,^GSPC,2026-12-21
+APA,APA Corporation,us,S&P 500,^GSPC,2026-12-21
+APO,Apollo Global Management,us,S&P 500,^GSPC,2026-12-21
+AAPL,Apple Inc.,us,S&P 500,^GSPC,2026-12-21
+AMAT,Applied Materials,us,S&P 500,^GSPC,2026-12-21
+APP,AppLovin,us,S&P 500,^GSPC,2026-12-21
+APTV,Aptiv,us,S&P 500,^GSPC,2026-12-21
+ACGL,Arch Capital Group,us,S&P 500,^GSPC,2026-12-21
+ADM,Archer Daniels Midland,us,S&P 500,^GSPC,2026-12-21
+ARES,Ares Management,us,S&P 500,^GSPC,2026-12-21
+ANET,Arista Networks,us,S&P 500,^GSPC,2026-12-21
+AJG,Arthur J. Gallagher & Co.,us,S&P 500,^GSPC,2026-12-21
+AIZ,Assurant,us,S&P 500,^GSPC,2026-12-21
+T,AT&T,us,S&P 500,^GSPC,2026-12-21
+ATO,Atmos Energy,us,S&P 500,^GSPC,2026-12-21
+ADSK,Autodesk,us,S&P 500,^GSPC,2026-12-21
+ADP,Automatic Data Processing,us,S&P 500,^GSPC,2026-12-21
+AZO,AutoZone,us,S&P 500,^GSPC,2026-12-21
+AVY,Avery Dennison,us,S&P 500,^GSPC,2026-12-21
+AXON,Axon Enterprise,us,S&P 500,^GSPC,2026-12-21
+BKR,Baker Hughes,us,S&P 500,^GSPC,2026-12-21
+BALL,Ball Corporation,us,S&P 500,^GSPC,2026-12-21
+BAC,Bank of America,us,S&P 500,^GSPC,2026-12-21
+BAX,Baxter International,us,S&P 500,^GSPC,2026-12-21
+BDX,Becton Dickinson,us,S&P 500,^GSPC,2026-12-21
+BRK-B,Berkshire Hathaway,us,S&P 500,^GSPC,2026-12-21
+BBY,Best Buy,us,S&P 500,^GSPC,2026-12-21
+BIIB,Biogen,us,S&P 500,^GSPC,2026-12-21
+BLK,BlackRock,us,S&P 500,^GSPC,2026-12-21
+BX,Blackstone Inc.,us,S&P 500,^GSPC,2026-12-21
+XYZ,"Block, Inc.",us,S&P 500,^GSPC,2026-12-21
+BE,Bloom Energy,us,S&P 500,^GSPC,2026-12-21
+BNY,BNY Mellon,us,S&P 500,^GSPC,2026-12-21
+BA,Boeing,us,S&P 500,^GSPC,2026-12-21
+BKNG,Booking Holdings,us,S&P 500,^GSPC,2026-12-21
+BSX,Boston Scientific,us,S&P 500,^GSPC,2026-12-21
+BMY,Bristol Myers Squibb,us,S&P 500,^GSPC,2026-12-21
+AVGO,Broadcom,us,S&P 500,^GSPC,2026-12-21
+BR,Broadridge Financial Solutions,us,S&P 500,^GSPC,2026-12-21
+BRO,Brown & Brown,us,S&P 500,^GSPC,2026-12-21
+BF-B,Brown–Forman,us,S&P 500,^GSPC,2026-12-21
+BG,Bunge Global,us,S&P 500,^GSPC,2026-12-21
+BXP,"BXP, Inc.",us,S&P 500,^GSPC,2026-12-21
+CHRW,C.H. Robinson,us,S&P 500,^GSPC,2026-12-21
+CDNS,Cadence Design Systems,us,S&P 500,^GSPC,2026-12-21
+CPT,Camden Property Trust,us,S&P 500,^GSPC,2026-12-21
+COF,Capital One,us,S&P 500,^GSPC,2026-12-21
+CAH,Cardinal Health,us,S&P 500,^GSPC,2026-12-21
+CCL,Carnival Corporation,us,S&P 500,^GSPC,2026-12-21
+CARR,Carrier Global,us,S&P 500,^GSPC,2026-12-21
+CVNA,Carvana,us,S&P 500,^GSPC,2026-12-21
+CASY,Casey's,us,S&P 500,^GSPC,2026-12-21
+CAT,Caterpillar Inc.,us,S&P 500,^GSPC,2026-12-21
+CBOE,Cboe Global Markets,us,S&P 500,^GSPC,2026-12-21
+CBRE,CBRE Group,us,S&P 500,^GSPC,2026-12-21
+CDW,CDW Corporation,us,S&P 500,^GSPC,2026-12-21
+COR,Cencora,us,S&P 500,^GSPC,2026-12-21
+CNC,Centene Corporation,us,S&P 500,^GSPC,2026-12-21
+CNP,CenterPoint Energy,us,S&P 500,^GSPC,2026-12-21
+CF,CF Industries,us,S&P 500,^GSPC,2026-12-21
+CRL,Charles River Laboratories,us,S&P 500,^GSPC,2026-12-21
+SCHW,Charles Schwab Corporation,us,S&P 500,^GSPC,2026-12-21
+CHTR,Charter Communications,us,S&P 500,^GSPC,2026-12-21
+CVX,Chevron Corporation,us,S&P 500,^GSPC,2026-12-21
+CMG,Chipotle Mexican Grill,us,S&P 500,^GSPC,2026-12-21
+CB,Chubb Limited,us,S&P 500,^GSPC,2026-12-21
+CHD,Church & Dwight,us,S&P 500,^GSPC,2026-12-21
+CIEN,Ciena,us,S&P 500,^GSPC,2026-12-21
+CI,Cigna,us,S&P 500,^GSPC,2026-12-21
+CINF,Cincinnati Financial,us,S&P 500,^GSPC,2026-12-21
+CTAS,Cintas,us,S&P 500,^GSPC,2026-12-21
+CSCO,Cisco,us,S&P 500,^GSPC,2026-12-21
+C,Citigroup,us,S&P 500,^GSPC,2026-12-21
+CFG,Citizens Financial Group,us,S&P 500,^GSPC,2026-12-21
+CLX,Clorox,us,S&P 500,^GSPC,2026-12-21
+CME,CME Group,us,S&P 500,^GSPC,2026-12-21
+CMS,CMS Energy,us,S&P 500,^GSPC,2026-12-21
+KO,Coca-Cola Company (The),us,S&P 500,^GSPC,2026-12-21
+CTSH,Cognizant,us,S&P 500,^GSPC,2026-12-21
+COHR,Coherent Corp.,us,S&P 500,^GSPC,2026-12-21
+COIN,Coinbase,us,S&P 500,^GSPC,2026-12-21
+CL,Colgate-Palmolive,us,S&P 500,^GSPC,2026-12-21
+CMCSA,Comcast,us,S&P 500,^GSPC,2026-12-21
+FIX,Comfort Systems USA,us,S&P 500,^GSPC,2026-12-21
+COP,ConocoPhillips,us,S&P 500,^GSPC,2026-12-21
+ED,Consolidated Edison,us,S&P 500,^GSPC,2026-12-21
+STZ,Constellation Brands,us,S&P 500,^GSPC,2026-12-21
+CEG,Constellation Energy,us,S&P 500,^GSPC,2026-12-21
+COO,Cooper Companies (The),us,S&P 500,^GSPC,2026-12-21
+CPRT,Copart,us,S&P 500,^GSPC,2026-12-21
+GLW,Corning Inc.,us,S&P 500,^GSPC,2026-12-21
+CPAY,Corpay,us,S&P 500,^GSPC,2026-12-21
+CSGP,CoStar Group,us,S&P 500,^GSPC,2026-12-21
+COST,Costco,us,S&P 500,^GSPC,2026-12-21
+CRH,CRH plc,us,S&P 500,^GSPC,2026-12-21
+CRWD,CrowdStrike,us,S&P 500,^GSPC,2026-12-21
+CCI,Crown Castle,us,S&P 500,^GSPC,2026-12-21
+CSX,CSX Corporation,us,S&P 500,^GSPC,2026-12-21
+CMI,Cummins,us,S&P 500,^GSPC,2026-12-21
+CVS,CVS Health,us,S&P 500,^GSPC,2026-12-21
+DHR,Danaher Corporation,us,S&P 500,^GSPC,2026-12-21
+DRI,Darden Restaurants,us,S&P 500,^GSPC,2026-12-21
+DDOG,Datadog,us,S&P 500,^GSPC,2026-12-21
+DVA,DaVita,us,S&P 500,^GSPC,2026-12-21
+DECK,Deckers Brands,us,S&P 500,^GSPC,2026-12-21
+DE,Deere & Company,us,S&P 500,^GSPC,2026-12-21
+DELL,Dell Technologies,us,S&P 500,^GSPC,2026-12-21
+DAL,Delta Air Lines,us,S&P 500,^GSPC,2026-12-21
+DVN,Devon Energy,us,S&P 500,^GSPC,2026-12-21
+DXCM,Dexcom,us,S&P 500,^GSPC,2026-12-21
+FANG,Diamondback Energy,us,S&P 500,^GSPC,2026-12-21
+DLR,Digital Realty,us,S&P 500,^GSPC,2026-12-21
+DG,Dollar General,us,S&P 500,^GSPC,2026-12-21
+DLTR,Dollar Tree,us,S&P 500,^GSPC,2026-12-21
+D,Dominion Energy,us,S&P 500,^GSPC,2026-12-21
+DPZ,Domino's,us,S&P 500,^GSPC,2026-12-21
+DASH,DoorDash,us,S&P 500,^GSPC,2026-12-21
+DOV,Dover Corporation,us,S&P 500,^GSPC,2026-12-21
+DOW,Dow Inc.,us,S&P 500,^GSPC,2026-12-21
+DHI,D. R. Horton,us,S&P 500,^GSPC,2026-12-21
+DTE,DTE Energy,us,S&P 500,^GSPC,2026-12-21
+DUK,Duke Energy,us,S&P 500,^GSPC,2026-12-21
+DD,DuPont,us,S&P 500,^GSPC,2026-12-21
+ETN,Eaton Corporation,us,S&P 500,^GSPC,2026-12-21
+EBAY,eBay Inc.,us,S&P 500,^GSPC,2026-12-21
+ECHO,EchoStar,us,S&P 500,^GSPC,2026-12-21
+ECL,Ecolab,us,S&P 500,^GSPC,2026-12-21
+EIX,Edison International,us,S&P 500,^GSPC,2026-12-21
+EW,Edwards Lifesciences,us,S&P 500,^GSPC,2026-12-21
+ELV,Elevance Health,us,S&P 500,^GSPC,2026-12-21
+EME,Emcor,us,S&P 500,^GSPC,2026-12-21
+EMR,Emerson Electric,us,S&P 500,^GSPC,2026-12-21
+ETR,Entergy,us,S&P 500,^GSPC,2026-12-21
+EOG,EOG Resources,us,S&P 500,^GSPC,2026-12-21
+EQT,EQT Corporation,us,S&P 500,^GSPC,2026-12-21
+EFX,Equifax,us,S&P 500,^GSPC,2026-12-21
+EQIX,Equinix,us,S&P 500,^GSPC,2026-12-21
+ERIE,Erie Indemnity,us,S&P 500,^GSPC,2026-12-21
+ESS,Essex Property Trust,us,S&P 500,^GSPC,2026-12-21
+EL,Estée Lauder Companies (The),us,S&P 500,^GSPC,2026-12-21
+EG,Everest Group,us,S&P 500,^GSPC,2026-12-21
+EVRG,Evergy,us,S&P 500,^GSPC,2026-12-21
+P,Everpure,us,S&P 500,^GSPC,2026-12-21
+ES,Eversource Energy,us,S&P 500,^GSPC,2026-12-21
+EXC,Exelon,us,S&P 500,^GSPC,2026-12-21
+EXE,Expand Energy,us,S&P 500,^GSPC,2026-12-21
+EXPE,Expedia Group,us,S&P 500,^GSPC,2026-12-21
+EXPD,Expeditors International,us,S&P 500,^GSPC,2026-12-21
+EXR,Extra Space Storage,us,S&P 500,^GSPC,2026-12-21
+XOM,ExxonMobil,us,S&P 500,^GSPC,2026-12-21
+FFIV,"F5, Inc.",us,S&P 500,^GSPC,2026-12-21
+FDS,FactSet,us,S&P 500,^GSPC,2026-12-21
+FICO,Fair Isaac,us,S&P 500,^GSPC,2026-12-21
+FAST,Fastenal,us,S&P 500,^GSPC,2026-12-21
+FRT,Federal Realty Investment Trust,us,S&P 500,^GSPC,2026-12-21
+FDX,FedEx,us,S&P 500,^GSPC,2026-12-21
+FDXF,FedEx Freight,us,S&P 500,^GSPC,2026-12-21
+FERG,Ferguson Enterprises,us,S&P 500,^GSPC,2026-12-21
+FIS,Fidelity National Information Services,us,S&P 500,^GSPC,2026-12-21
+FITB,Fifth Third Bancorp,us,S&P 500,^GSPC,2026-12-21
+FSLR,First Solar,us,S&P 500,^GSPC,2026-12-21
+FE,FirstEnergy,us,S&P 500,^GSPC,2026-12-21
+FISV,Fiserv,us,S&P 500,^GSPC,2026-12-21
+FLEX,Flex Ltd.,us,S&P 500,^GSPC,2026-12-21
+F,Ford Motor Company,us,S&P 500,^GSPC,2026-12-21
+FTNT,Fortinet,us,S&P 500,^GSPC,2026-12-21
+FTV,Fortive,us,S&P 500,^GSPC,2026-12-21
+FOXA,Fox Corporation (Class A),us,S&P 500,^GSPC,2026-12-21
+FOX,Fox Corporation (Class B),us,S&P 500,^GSPC,2026-12-21
+BEN,Franklin Resources,us,S&P 500,^GSPC,2026-12-21
+FCX,Freeport-McMoRan,us,S&P 500,^GSPC,2026-12-21
+GRMN,Garmin,us,S&P 500,^GSPC,2026-12-21
+IT,Gartner,us,S&P 500,^GSPC,2026-12-21
+GE,GE Aerospace,us,S&P 500,^GSPC,2026-12-21
+GEHC,GE HealthCare,us,S&P 500,^GSPC,2026-12-21
+GEV,GE Vernova,us,S&P 500,^GSPC,2026-12-21
+GEN,Gen Digital,us,S&P 500,^GSPC,2026-12-21
+GNRC,Generac,us,S&P 500,^GSPC,2026-12-21
+GD,General Dynamics,us,S&P 500,^GSPC,2026-12-21
+GIS,General Mills,us,S&P 500,^GSPC,2026-12-21
+GM,General Motors,us,S&P 500,^GSPC,2026-12-21
+GPC,Genuine Parts Company,us,S&P 500,^GSPC,2026-12-21
+GILD,Gilead Sciences,us,S&P 500,^GSPC,2026-12-21
+GPN,Global Payments,us,S&P 500,^GSPC,2026-12-21
+GL,Globe Life,us,S&P 500,^GSPC,2026-12-21
+GDDY,GoDaddy,us,S&P 500,^GSPC,2026-12-21
+GS,Goldman Sachs,us,S&P 500,^GSPC,2026-12-21
+HAL,Halliburton,us,S&P 500,^GSPC,2026-12-21
+HIG,Hartford (The),us,S&P 500,^GSPC,2026-12-21
+HAS,Hasbro,us,S&P 500,^GSPC,2026-12-21
+HCA,HCA Healthcare,us,S&P 500,^GSPC,2026-12-21
+DOC,Healthpeak Properties,us,S&P 500,^GSPC,2026-12-21
+HSIC,Henry Schein,us,S&P 500,^GSPC,2026-12-21
+HSY,Hershey Company (The),us,S&P 500,^GSPC,2026-12-21
+HPE,Hewlett Packard Enterprise,us,S&P 500,^GSPC,2026-12-21
+HLT,Hilton Worldwide,us,S&P 500,^GSPC,2026-12-21
+HD,Home Depot (The),us,S&P 500,^GSPC,2026-12-21
+HONA,Honeywell Aerospace,us,S&P 500,^GSPC,2026-12-21
+HON,Honeywell Technologies,us,S&P 500,^GSPC,2026-12-21
+HRL,Hormel Foods,us,S&P 500,^GSPC,2026-12-21
+HST,Host Hotels & Resorts,us,S&P 500,^GSPC,2026-12-21
+HWM,Howmet Aerospace,us,S&P 500,^GSPC,2026-12-21
+HPQ,HP Inc.,us,S&P 500,^GSPC,2026-12-21
+HUBB,Hubbell Incorporated,us,S&P 500,^GSPC,2026-12-21
+HUM,Humana,us,S&P 500,^GSPC,2026-12-21
+HBAN,Huntington Bancshares,us,S&P 500,^GSPC,2026-12-21
+HII,Huntington Ingalls Industries,us,S&P 500,^GSPC,2026-12-21
+IBM,IBM,us,S&P 500,^GSPC,2026-12-21
+IEX,IDEX Corporation,us,S&P 500,^GSPC,2026-12-21
+IDXX,Idexx Laboratories,us,S&P 500,^GSPC,2026-12-21
+ITW,Illinois Tool Works,us,S&P 500,^GSPC,2026-12-21
+ILMN,"Illumina, Inc.",us,S&P 500,^GSPC,2026-12-21
+INCY,Incyte,us,S&P 500,^GSPC,2026-12-21
+IR,Ingersoll Rand,us,S&P 500,^GSPC,2026-12-21
+PODD,Insulet Corporation,us,S&P 500,^GSPC,2026-12-21
+INTC,Intel,us,S&P 500,^GSPC,2026-12-21
+IBKR,Interactive Brokers,us,S&P 500,^GSPC,2026-12-21
+ICE,Intercontinental Exchange,us,S&P 500,^GSPC,2026-12-21
+IFF,International Flavors & Fragrances,us,S&P 500,^GSPC,2026-12-21
+IP,International Paper,us,S&P 500,^GSPC,2026-12-21
+INTU,Intuit,us,S&P 500,^GSPC,2026-12-21
+ISRG,Intuitive Surgical,us,S&P 500,^GSPC,2026-12-21
+IVZ,Invesco,us,S&P 500,^GSPC,2026-12-21
+INVH,Invitation Homes,us,S&P 500,^GSPC,2026-12-21
+IQV,IQVIA,us,S&P 500,^GSPC,2026-12-21
+IRM,Iron Mountain,us,S&P 500,^GSPC,2026-12-21
+JBHT,J.B. Hunt,us,S&P 500,^GSPC,2026-12-21
+JBL,Jabil,us,S&P 500,^GSPC,2026-12-21
+JKHY,Jack Henry & Associates,us,S&P 500,^GSPC,2026-12-21
+J,Jacobs Solutions,us,S&P 500,^GSPC,2026-12-21
+JNJ,Johnson & Johnson,us,S&P 500,^GSPC,2026-12-21
+JCI,Johnson Controls,us,S&P 500,^GSPC,2026-12-21
+JPM,JPMorgan Chase,us,S&P 500,^GSPC,2026-12-21
+KDP,Keurig Dr Pepper,us,S&P 500,^GSPC,2026-12-21
+KEY,KeyCorp,us,S&P 500,^GSPC,2026-12-21
+KEYS,Keysight Technologies,us,S&P 500,^GSPC,2026-12-21
+KMB,Kimberly-Clark,us,S&P 500,^GSPC,2026-12-21
+KIM,Kimco Realty,us,S&P 500,^GSPC,2026-12-21
+KMI,Kinder Morgan,us,S&P 500,^GSPC,2026-12-21
+KKR,KKR & Co.,us,S&P 500,^GSPC,2026-12-21
+KLAC,KLA Corporation,us,S&P 500,^GSPC,2026-12-21
+KHC,Kraft Heinz,us,S&P 500,^GSPC,2026-12-21
+KR,Kroger,us,S&P 500,^GSPC,2026-12-21
+LHX,L3Harris,us,S&P 500,^GSPC,2026-12-21
+LH,Labcorp,us,S&P 500,^GSPC,2026-12-21
+LRCX,Lam Research,us,S&P 500,^GSPC,2026-12-21
+LVS,Las Vegas Sands,us,S&P 500,^GSPC,2026-12-21
+LDOS,Leidos,us,S&P 500,^GSPC,2026-12-21
+LEN,Lennar,us,S&P 500,^GSPC,2026-12-21
+LII,Lennox International,us,S&P 500,^GSPC,2026-12-21
+LLY,Lilly (Eli),us,S&P 500,^GSPC,2026-12-21
+LIN,Linde plc,us,S&P 500,^GSPC,2026-12-21
+LYV,Live Nation Entertainment,us,S&P 500,^GSPC,2026-12-21
+LMT,Lockheed Martin,us,S&P 500,^GSPC,2026-12-21
+L,Loews Corporation,us,S&P 500,^GSPC,2026-12-21
+LOW,Lowe's,us,S&P 500,^GSPC,2026-12-21
+LULU,Lululemon Athletica,us,S&P 500,^GSPC,2026-12-21
+LITE,Lumentum,us,S&P 500,^GSPC,2026-12-21
+LYB,LyondellBasell,us,S&P 500,^GSPC,2026-12-21
+MTB,M&T Bank,us,S&P 500,^GSPC,2026-12-21
+MPC,Marathon Petroleum,us,S&P 500,^GSPC,2026-12-21
+MAR,Marriott International,us,S&P 500,^GSPC,2026-12-21
+MRSH,Marsh McLennan,us,S&P 500,^GSPC,2026-12-21
+MLM,Martin Marietta Materials,us,S&P 500,^GSPC,2026-12-21
+MRVL,Marvell Technology,us,S&P 500,^GSPC,2026-12-21
+MAS,Masco,us,S&P 500,^GSPC,2026-12-21
+MA,Mastercard,us,S&P 500,^GSPC,2026-12-21
+MKC,McCormick & Company,us,S&P 500,^GSPC,2026-12-21
+MCD,McDonald's,us,S&P 500,^GSPC,2026-12-21
+MCK,McKesson,us,S&P 500,^GSPC,2026-12-21
+MDT,Medtronic,us,S&P 500,^GSPC,2026-12-21
+MRK,Merck & Co.,us,S&P 500,^GSPC,2026-12-21
+META,Meta Platforms,us,S&P 500,^GSPC,2026-12-21
+MET,MetLife,us,S&P 500,^GSPC,2026-12-21
+MTD,Mettler Toledo,us,S&P 500,^GSPC,2026-12-21
+MGM,MGM Resorts,us,S&P 500,^GSPC,2026-12-21
+MCHP,Microchip Technology,us,S&P 500,^GSPC,2026-12-21
+MU,Micron Technology,us,S&P 500,^GSPC,2026-12-21
+MSFT,Microsoft,us,S&P 500,^GSPC,2026-12-21
+MAA,Mid-America Apartment Communities,us,S&P 500,^GSPC,2026-12-21
+MRNA,Moderna,us,S&P 500,^GSPC,2026-12-21
+MDLZ,Mondelez International,us,S&P 500,^GSPC,2026-12-21
+MPWR,Monolithic Power Systems,us,S&P 500,^GSPC,2026-12-21
+MNST,Monster Beverage,us,S&P 500,^GSPC,2026-12-21
+MCO,Moody's Corporation,us,S&P 500,^GSPC,2026-12-21
+MS,Morgan Stanley,us,S&P 500,^GSPC,2026-12-21
+MOS,Mosaic Company (The),us,S&P 500,^GSPC,2026-12-21
+MSI,Motorola Solutions,us,S&P 500,^GSPC,2026-12-21
+MSCI,MSCI,us,S&P 500,^GSPC,2026-12-21
+NDAQ,"Nasdaq, Inc.",us,S&P 500,^GSPC,2026-12-21
+NTAP,NetApp,us,S&P 500,^GSPC,2026-12-21
+NFLX,Netflix,us,S&P 500,^GSPC,2026-12-21
+NEM,Newmont,us,S&P 500,^GSPC,2026-12-21
+NWSA,News Corp (Class A),us,S&P 500,^GSPC,2026-12-21
+NWS,News Corp (Class B),us,S&P 500,^GSPC,2026-12-21
+NEE,NextEra Energy,us,S&P 500,^GSPC,2026-12-21
+NKE,"Nike, Inc.",us,S&P 500,^GSPC,2026-12-21
+NI,NiSource,us,S&P 500,^GSPC,2026-12-21
+NDSN,Nordson Corporation,us,S&P 500,^GSPC,2026-12-21
+NSC,Norfolk Southern,us,S&P 500,^GSPC,2026-12-21
+NTRS,Northern Trust,us,S&P 500,^GSPC,2026-12-21
+NOC,Northrop Grumman,us,S&P 500,^GSPC,2026-12-21
+NCLH,Norwegian Cruise Line Holdings,us,S&P 500,^GSPC,2026-12-21
+NRG,NRG Energy,us,S&P 500,^GSPC,2026-12-21
+NUE,Nucor,us,S&P 500,^GSPC,2026-12-21
+NVDA,Nvidia,us,S&P 500,^GSPC,2026-12-21
+NVR,"NVR, Inc.",us,S&P 500,^GSPC,2026-12-21
+NXPI,NXP Semiconductors,us,S&P 500,^GSPC,2026-12-21
+ORLY,O'Reilly Automotive,us,S&P 500,^GSPC,2026-12-21
+OXY,Occidental Petroleum,us,S&P 500,^GSPC,2026-12-21
+OKTA,"Okta, Inc.",us,S&P 500,^GSPC,2026-12-21
+ODFL,Old Dominion,us,S&P 500,^GSPC,2026-12-21
+OMC,Omnicom Group,us,S&P 500,^GSPC,2026-12-21
+ON,ON Semiconductor,us,S&P 500,^GSPC,2026-12-21
+OKE,Oneok,us,S&P 500,^GSPC,2026-12-21
+ORCL,Oracle Corporation,us,S&P 500,^GSPC,2026-12-21
+OTIS,Otis Worldwide,us,S&P 500,^GSPC,2026-12-21
+PCAR,Paccar,us,S&P 500,^GSPC,2026-12-21
+PKG,Packaging Corporation of America,us,S&P 500,^GSPC,2026-12-21
+PLTR,Palantir Technologies,us,S&P 500,^GSPC,2026-12-21
+PANW,Palo Alto Networks,us,S&P 500,^GSPC,2026-12-21
+PH,Parker Hannifin,us,S&P 500,^GSPC,2026-12-21
+PAYX,Paychex,us,S&P 500,^GSPC,2026-12-21
+PYPL,PayPal,us,S&P 500,^GSPC,2026-12-21
+PNR,Pentair,us,S&P 500,^GSPC,2026-12-21
+PEP,PepsiCo,us,S&P 500,^GSPC,2026-12-21
+PFE,Pfizer,us,S&P 500,^GSPC,2026-12-21
+PCG,PG&E Corporation,us,S&P 500,^GSPC,2026-12-21
+PM,Philip Morris International,us,S&P 500,^GSPC,2026-12-21
+PSX,Phillips 66,us,S&P 500,^GSPC,2026-12-21
+PNW,Pinnacle West Capital,us,S&P 500,^GSPC,2026-12-21
+PNC,PNC Financial Services,us,S&P 500,^GSPC,2026-12-21
+PPG,PPG Industries,us,S&P 500,^GSPC,2026-12-21
+PPL,PPL Corporation,us,S&P 500,^GSPC,2026-12-21
+PFG,Principal Financial Group,us,S&P 500,^GSPC,2026-12-21
+PG,Procter & Gamble,us,S&P 500,^GSPC,2026-12-21
+PGR,Progressive Corporation,us,S&P 500,^GSPC,2026-12-21
+PLD,Prologis,us,S&P 500,^GSPC,2026-12-21
+PRU,Prudential Financial,us,S&P 500,^GSPC,2026-12-21
+PTC,PTC Inc.,us,S&P 500,^GSPC,2026-12-21
+PEG,Public Service Enterprise Group,us,S&P 500,^GSPC,2026-12-21
+PSA,Public Storage,us,S&P 500,^GSPC,2026-12-21
+PHM,PulteGroup,us,S&P 500,^GSPC,2026-12-21
+Q,Qnity Electronics,us,S&P 500,^GSPC,2026-12-21
+QCOM,Qualcomm,us,S&P 500,^GSPC,2026-12-21
+PWR,Quanta Services,us,S&P 500,^GSPC,2026-12-21
+DGX,Quest Diagnostics,us,S&P 500,^GSPC,2026-12-21
+RL,Ralph Lauren Corporation,us,S&P 500,^GSPC,2026-12-21
+RJF,Raymond James Financial,us,S&P 500,^GSPC,2026-12-21
+RDDT,Reddit,us,S&P 500,^GSPC,2026-12-21
+O,Realty Income,us,S&P 500,^GSPC,2026-12-21
+REG,Regency Centers,us,S&P 500,^GSPC,2026-12-21
+REGN,Regeneron Pharmaceuticals,us,S&P 500,^GSPC,2026-12-21
+RF,Regions Financial Corporation,us,S&P 500,^GSPC,2026-12-21
+RSG,Republic Services,us,S&P 500,^GSPC,2026-12-21
+RMD,ResMed,us,S&P 500,^GSPC,2026-12-21
+RVTY,Revvity,us,S&P 500,^GSPC,2026-12-21
+HOOD,Robinhood Markets,us,S&P 500,^GSPC,2026-12-21
+RKT,Rocket Companies,us,S&P 500,^GSPC,2026-12-21
+ROK,Rockwell Automation,us,S&P 500,^GSPC,2026-12-21
+ROL,"Rollins, Inc.",us,S&P 500,^GSPC,2026-12-21
+ROP,Roper Technologies,us,S&P 500,^GSPC,2026-12-21
+ROST,Ross Stores,us,S&P 500,^GSPC,2026-12-21
+RCL,Royal Caribbean Group,us,S&P 500,^GSPC,2026-12-21
+RTX,RTX Corporation,us,S&P 500,^GSPC,2026-12-21
+SPGI,S&P Global,us,S&P 500,^GSPC,2026-12-21
+CRM,Salesforce,us,S&P 500,^GSPC,2026-12-21
+SNDK,Sandisk,us,S&P 500,^GSPC,2026-12-21
+SBAC,SBA Communications,us,S&P 500,^GSPC,2026-12-21
+SLB,Schlumberger,us,S&P 500,^GSPC,2026-12-21
+STX,Seagate Technology,us,S&P 500,^GSPC,2026-12-21
+SRE,Sempra,us,S&P 500,^GSPC,2026-12-21
+NOW,ServiceNow,us,S&P 500,^GSPC,2026-12-21
+SN,SharkNinja,us,S&P 500,^GSPC,2026-12-21
+SHW,Sherwin-Williams,us,S&P 500,^GSPC,2026-12-21
+SPG,Simon Property Group,us,S&P 500,^GSPC,2026-12-21
+SKYD,Skydance,us,S&P 500,^GSPC,2026-12-21
+SWKS,Skyworks Solutions,us,S&P 500,^GSPC,2026-12-21
+SJM,J.M. Smucker Company (The),us,S&P 500,^GSPC,2026-12-21
+SW,Smurfit Westrock,us,S&P 500,^GSPC,2026-12-21
+SNA,Snap-on,us,S&P 500,^GSPC,2026-12-21
+SOLV,Solventum,us,S&P 500,^GSPC,2026-12-21
+SO,Southern Company,us,S&P 500,^GSPC,2026-12-21
+LUV,Southwest Airlines,us,S&P 500,^GSPC,2026-12-21
+SWK,Stanley Black & Decker,us,S&P 500,^GSPC,2026-12-21
+SBUX,Starbucks,us,S&P 500,^GSPC,2026-12-21
+STT,State Street Corporation,us,S&P 500,^GSPC,2026-12-21
+STLD,Steel Dynamics,us,S&P 500,^GSPC,2026-12-21
+STE,Steris,us,S&P 500,^GSPC,2026-12-21
+SYK,Stryker Corporation,us,S&P 500,^GSPC,2026-12-21
+SMCI,Supermicro,us,S&P 500,^GSPC,2026-12-21
+SYF,Synchrony Financial,us,S&P 500,^GSPC,2026-12-21
+SNPS,Synopsys,us,S&P 500,^GSPC,2026-12-21
+SYY,Sysco,us,S&P 500,^GSPC,2026-12-21
+TMUS,T-Mobile US,us,S&P 500,^GSPC,2026-12-21
+TROW,T. Rowe Price,us,S&P 500,^GSPC,2026-12-21
+TTWO,Take-Two Interactive,us,S&P 500,^GSPC,2026-12-21
+TPR,"Tapestry, Inc.",us,S&P 500,^GSPC,2026-12-21
+TRGP,Targa Resources,us,S&P 500,^GSPC,2026-12-21
+TGT,Target Corporation,us,S&P 500,^GSPC,2026-12-21
+TEL,TE Connectivity,us,S&P 500,^GSPC,2026-12-21
+TDY,Teledyne Technologies,us,S&P 500,^GSPC,2026-12-21
+TER,Teradyne,us,S&P 500,^GSPC,2026-12-21
+TSLA,"Tesla, Inc.",us,S&P 500,^GSPC,2026-12-21
+TXN,Texas Instruments,us,S&P 500,^GSPC,2026-12-21
+TPL,Texas Pacific Land Corporation,us,S&P 500,^GSPC,2026-12-21
+TXT,Textron,us,S&P 500,^GSPC,2026-12-21
+TMO,Thermo Fisher Scientific,us,S&P 500,^GSPC,2026-12-21
+TJX,TJX Companies,us,S&P 500,^GSPC,2026-12-21
+TKO,TKO Group Holdings,us,S&P 500,^GSPC,2026-12-21
+TSCO,Tractor Supply,us,S&P 500,^GSPC,2026-12-21
+TT,Trane Technologies,us,S&P 500,^GSPC,2026-12-21
+TDG,TransDigm Group,us,S&P 500,^GSPC,2026-12-21
+TRV,Travelers Companies (The),us,S&P 500,^GSPC,2026-12-21
+TRMB,Trimble Inc.,us,S&P 500,^GSPC,2026-12-21
+TFC,Truist Financial,us,S&P 500,^GSPC,2026-12-21
+TWLO,Twilio,us,S&P 500,^GSPC,2026-12-21
+TYL,Tyler Technologies,us,S&P 500,^GSPC,2026-12-21
+TSN,Tyson Foods,us,S&P 500,^GSPC,2026-12-21
+USB,U.S. Bancorp,us,S&P 500,^GSPC,2026-12-21
+UBER,Uber,us,S&P 500,^GSPC,2026-12-21
+UDR,"UDR, Inc.",us,S&P 500,^GSPC,2026-12-21
+ULTA,Ulta Beauty,us,S&P 500,^GSPC,2026-12-21
+UNP,Union Pacific Corporation,us,S&P 500,^GSPC,2026-12-21
+UAL,United Airlines Holdings,us,S&P 500,^GSPC,2026-12-21
+UPS,United Parcel Service,us,S&P 500,^GSPC,2026-12-21
+URI,United Rentals,us,S&P 500,^GSPC,2026-12-21
+UNH,UnitedHealth Group,us,S&P 500,^GSPC,2026-12-21
+UHS,Universal Health Services,us,S&P 500,^GSPC,2026-12-21
+VLO,Valero Energy,us,S&P 500,^GSPC,2026-12-21
+VEEV,Veeva Systems,us,S&P 500,^GSPC,2026-12-21
+VTR,Ventas,us,S&P 500,^GSPC,2026-12-21
+VLTO,Veralto,us,S&P 500,^GSPC,2026-12-21
+VRSN,Verisign,us,S&P 500,^GSPC,2026-12-21
+VRSK,Verisk Analytics,us,S&P 500,^GSPC,2026-12-21
+VZ,Verizon,us,S&P 500,^GSPC,2026-12-21
+VRTX,Vertex Pharmaceuticals,us,S&P 500,^GSPC,2026-12-21
+VRT,Vertiv,us,S&P 500,^GSPC,2026-12-21
+VTRS,Viatris,us,S&P 500,^GSPC,2026-12-21
+VICI,Vici Properties,us,S&P 500,^GSPC,2026-12-21
+V,Visa Inc.,us,S&P 500,^GSPC,2026-12-21
+VST,Vistra Corp.,us,S&P 500,^GSPC,2026-12-21
+VMRK,Vivmark Residential,us,S&P 500,^GSPC,2026-12-21
+VMC,Vulcan Materials Company,us,S&P 500,^GSPC,2026-12-21
+VYLR,Vylor,us,S&P 500,^GSPC,2026-12-21
+WRB,W. R. Berkley Corporation,us,S&P 500,^GSPC,2026-12-21
+GWW,W. W. Grainger,us,S&P 500,^GSPC,2026-12-21
+WAB,Wabtec,us,S&P 500,^GSPC,2026-12-21
+WMT,Walmart,us,S&P 500,^GSPC,2026-12-21
+DIS,Walt Disney Company (The),us,S&P 500,^GSPC,2026-12-21
+WM,Waste Management,us,S&P 500,^GSPC,2026-12-21
+WAT,Waters Corporation,us,S&P 500,^GSPC,2026-12-21
+WEC,WEC Energy Group,us,S&P 500,^GSPC,2026-12-21
+WFC,Wells Fargo,us,S&P 500,^GSPC,2026-12-21
+WELL,Welltower,us,S&P 500,^GSPC,2026-12-21
+WST,West Pharmaceutical Services,us,S&P 500,^GSPC,2026-12-21
+WDC,Western Digital,us,S&P 500,^GSPC,2026-12-21
+WY,Weyerhaeuser,us,S&P 500,^GSPC,2026-12-21
+WSM,"Williams-Sonoma, Inc.",us,S&P 500,^GSPC,2026-12-21
+WMB,Williams Companies,us,S&P 500,^GSPC,2026-12-21
+WTW,Willis Towers Watson,us,S&P 500,^GSPC,2026-12-21
+WDAY,"Workday, Inc.",us,S&P 500,^GSPC,2026-12-21
+WYNN,Wynn Resorts,us,S&P 500,^GSPC,2026-12-21
+XEL,Xcel Energy,us,S&P 500,^GSPC,2026-12-21
+XYL,Xylem Inc.,us,S&P 500,^GSPC,2026-12-21
+YUM,Yum! Brands,us,S&P 500,^GSPC,2026-12-21
+ZBRA,Zebra Technologies,us,S&P 500,^GSPC,2026-12-21
+ZBH,Zimmer Biomet,us,S&P 500,^GSPC,2026-12-21
+ZTS,Zoetis,us,S&P 500,^GSPC,2026-12-21
+ALAB,Astera Labs,us,Nasdaq 100,^NDX,2026-12-21
+ALNY,Alnylam Pharmaceuticals,us,Nasdaq 100,^NDX,2026-12-21
+ARM,ARM Holdings,us,Nasdaq 100,^NDX,2026-12-21
+ASML,ASML Holding,us,Nasdaq 100,^NDX,2026-12-21
+CCEP,Coca-Cola Europacific Partners,us,Nasdaq 100,^NDX,2026-12-21
+CRWV,CoreWeave,us,Nasdaq 100,^NDX,2026-12-21
+FER,Ferrovial,us,Nasdaq 100,^NDX,2026-12-21
+"GOOG,",Alphabet Inc.,us,Nasdaq 100,^NDX,2026-12-21
+MELI,MercadoLibre,us,Nasdaq 100,^NDX,2026-12-21
+MSTR,Strategy,us,Nasdaq 100,^NDX,2026-12-21
+NBIS,Nebius Group,us,Nasdaq 100,^NDX,2026-12-21
+PDD,Pinduoduo,us,Nasdaq 100,^NDX,2026-12-21
+RLAB,Rocket Lab,us,Nasdaq 100,^NDX,2026-12-21
+SHOP,Shopify,us,Nasdaq 100,^NDX,2026-12-21
+SPCX,SpaceX,us,Nasdaq 100,^NDX,2026-12-21
+TRI,Thomson Reuters,us,Nasdaq 100,^NDX,2026-12-21

@@ -2,34 +2,52 @@
   "status": "ok",
   "region": "de",
   "boerse": "Xetra",
-  "handelstag": "2026-12-18",
-  "erstellt": "2026-12-18T21:04+01:00",
+  "handelstag": "2026-12-21",
+  "erstellt": "2026-12-21T23:45+01:00",
   "marktfilter": {
     "DAX": true,
     "MDAX": false,
     "TecDAX": true
   },
-  "top_signale": [],
+  "top_signale": [
+    {
+      "strategie_name": "Momentum-Ausbruch",
+      "ticker": "IOS.DE",
+      "name": "Ionos SE",
+      "index": "TecDAX",
+      "close": 38.0,
+      "max_einstieg": 39.14,
+      "stop": 35.34,
+      "ziel_ca": null,
+      "time_stop": 40,
+      "detail": "Neues 52W-Hoch, 6M-Performance 43%, 1.79x Volumen",
+      "earnings_flag": "",
+      "hebel_max": 10.2,
+      "ko_schwelle_max": 34.2798,
+      "max_einsatz_eur": 140.0,
+      "stop_abstand_pct": 0.07
+    }
+  ],
   "weitere_signale": 0,
   "gesperrt_oder_marktfilter": [],
   "heute_geschlossene_papier_trades": [],
   "offene_papier_trades": 2,
   "diagnose": {
     "universum": 100,
-    "kursreihen": 102,
+    "kursreihen": 101,
     "liquide_geprueft": 75,
     "rohsignale": {
       "A": 0,
-      "B": 0,
+      "B": 1,
       "C": 0
     }
   },
   "kennzahlen": {
     "A": {
       "name": "Turnaround",
-      "signale": 0,
+      "signale": 4,
       "offen": 0,
-      "wartend": 0,
+      "wartend": 4,
       "ausgelassen": 0,
       "geschlossen": 0,
       "trefferquote": null,
@@ -39,9 +57,9 @@
     },
     "B": {
       "name": "Momentum-Ausbruch",
-      "signale": 14,
+      "signale": 18,
       "offen": 3,
-      "wartend": 0,
+      "wartend": 4,
       "ausgelassen": 0,
       "geschlossen": 11,
       "trefferquote": 0.091,
@@ -51,15 +69,15 @@
     },
     "C": {
       "name": "Drift nach Zahlen",
-      "signale": 9,
+      "signale": 10,
       "offen": 1,
       "wartend": 1,
       "ausgelassen": 2,
-      "geschlossen": 5,
-      "trefferquote": 0.2,
+      "geschlossen": 6,
+      "trefferquote": 0.167,
       "avg_gewinn": 0.09,
-      "avg_verlust": -0.0409,
-      "erwartungswert": -0.0147
+      "avg_verlust": -0.0336,
+      "erwartungswert": -0.013
     }
   }
 }
