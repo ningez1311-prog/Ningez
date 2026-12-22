@@ -2,8 +2,8 @@
   "A": {
     "name": "Turnaround",
     "signale": 4,
-    "offen": 0,
-    "wartend": 4,
+    "offen": 4,
+    "wartend": 0,
     "ausgelassen": 0,
     "geschlossen": 0,
     "trefferquote": null,
@@ -14,8 +14,8 @@
   "B": {
     "name": "Momentum-Ausbruch",
     "signale": 18,
-    "offen": 3,
-    "wartend": 4,
+    "offen": 6,
+    "wartend": 1,
     "ausgelassen": 0,
     "geschlossen": 11,
     "trefferquote": 0.091,
@@ -26,8 +26,8 @@
   "C": {
     "name": "Drift nach Zahlen",
     "signale": 10,
-    "offen": 1,
-    "wartend": 1,
+    "offen": 2,
+    "wartend": 0,
     "ausgelassen": 2,
     "geschlossen": 6,
     "trefferquote": 0.167,
