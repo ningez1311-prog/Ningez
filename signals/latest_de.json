@@ -2,11 +2,11 @@
   "status": "ok",
   "region": "de",
   "boerse": "Xetra",
-  "handelstag": "2026-12-22",
-  "erstellt": "2026-12-22T22:03+01:00",
+  "handelstag": "2026-12-23",
+  "erstellt": "2026-12-23T21:54+01:00",
   "marktfilter": {
     "DAX": true,
-    "MDAX": false,
+    "MDAX": true,
     "TecDAX": true
   },
   "top_signale": [],
@@ -17,7 +17,7 @@
   "diagnose": {
     "universum": 100,
     "kursreihen": 102,
-    "liquide_geprueft": 75,
+    "liquide_geprueft": 74,
     "rohsignale": {
       "A": 0,
       "B": 0,
