@@ -1,6 +1,65 @@
 {
-  "status": "kein_handelstag",
+  "status": "ok",
   "region": "de",
-  "erstellt": "2026-12-25T22:56+01:00",
-  "letzter_handelstag": "2026-12-23"
+  "boerse": "Xetra",
+  "handelstag": "2026-12-29",
+  "erstellt": "2026-12-29T22:55+01:00",
+  "marktfilter": {
+    "DAX": true,
+    "MDAX": true,
+    "TecDAX": true
+  },
+  "top_signale": [],
+  "weitere_signale": 0,
+  "gesperrt_oder_marktfilter": [],
+  "heute_geschlossene_papier_trades": [],
+  "offene_papier_trades": 3,
+  "diagnose": {
+    "universum": 100,
+    "kursreihen": 101,
+    "liquide_geprueft": 72,
+    "rohsignale": {
+      "A": 0,
+      "B": 0,
+      "C": 0
+    }
+  },
+  "kennzahlen": {
+    "A": {
+      "name": "Turnaround",
+      "signale": 4,
+      "offen": 4,
+      "wartend": 0,
+      "ausgelassen": 0,
+      "geschlossen": 0,
+      "trefferquote": null,
+      "avg_gewinn": null,
+      "avg_verlust": null,
+      "erwartungswert": null
+    },
+    "B": {
+      "name": "Momentum-Ausbruch",
+      "signale": 18,
+      "offen": 7,
+      "wartend": 0,
+      "ausgelassen": 0,
+      "geschlossen": 11,
+      "trefferquote": 0.091,
+      "avg_gewinn": 0.0251,
+      "avg_verlust": -0.0342,
+      "erwartungswert": -0.0288
+    },
+    "C": {
+      "name": "Drift nach Zahlen",
+      "signale": 10,
+      "offen": 1,
+      "wartend": 0,
+      "ausgelassen": 2,
+      "geschlossen": 7,
+      "trefferquote": 0.143,
+      "avg_gewinn": 0.09,
+      "avg_verlust": -0.0389,
+      "erwartungswert": -0.0205
+    }
+  }
 }
