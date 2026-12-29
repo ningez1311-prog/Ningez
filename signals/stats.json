@@ -26,13 +26,13 @@
   "C": {
     "name": "Drift nach Zahlen",
     "signale": 10,
-    "offen": 2,
+    "offen": 1,
     "wartend": 0,
     "ausgelassen": 2,
-    "geschlossen": 6,
-    "trefferquote": 0.167,
+    "geschlossen": 7,
+    "trefferquote": 0.143,
     "avg_gewinn": 0.09,
-    "avg_verlust": -0.0336,
-    "erwartungswert": -0.013
+    "avg_verlust": -0.0389,
+    "erwartungswert": -0.0205
   }
 }
